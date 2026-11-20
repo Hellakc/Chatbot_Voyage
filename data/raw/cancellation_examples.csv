@@ -1,0 +1,251 @@
+text,intent,sub_intent,language
+Je souhaite annuler mon billet d'avion pour Paris.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Rome ?,cancellation,flight,fr
+Je ne peux plus voyager et je veux supprimer ma réservation de vol.,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Istanbul ?,cancellation,flight,fr
+J'aimerais demander l'annulation de mon vol.,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Barcelone.",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Dubaï.,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Le Caire.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Paris ?,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Londres ?,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Tunis.",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Barcelone.,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Dubaï.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Le Caire ?,cancellation,flight,fr
+Je voudrais annuler ma réservation d'hôtel à Paris.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Rome ?,cancellation,hotel,fr
+Je ne souhaite plus séjourner dans cet hôtel.,cancellation,hotel,fr
+Pouvez-vous supprimer ma réservation de chambre ?,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Tunis.,cancellation,hotel,fr
+"Finalement, j'ai changé d'hôtel et je veux annuler le premier.",cancellation,hotel,fr
+Merci d'annuler mon hébergement à Dubaï.,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Le Caire.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Paris ?,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Istanbul.,cancellation,hotel,fr
+Merci d'annuler mon hébergement à Barcelone.,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Dubaï.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Le Caire ?,cancellation,hotel,fr
+Je souhaite annuler mon voyage organisé en Tunisie.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Italie ?,cancellation,organized_trip,fr
+Je ne pourrai finalement pas participer au circuit.,cancellation,organized_trip,fr
+Pouvez-vous annuler mon forfait touristique ?,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Japon.,cancellation,organized_trip,fr
+J'aimerais obtenir l'annulation de mon séjour.,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Grèce.,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Égypte.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Tunisie ?,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Turquie.,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Espagne.,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Grèce.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Égypte ?,cancellation,organized_trip,fr
+Je veux annuler ma location de voiture à Paris.,cancellation,car_rental,fr
+Comment annuler le véhicule que j'ai réservé ?,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Londres.,cancellation,car_rental,fr
+Pouvez-vous annuler ma réservation de véhicule ?,cancellation,car_rental,fr
+Je souhaite supprimer ma réservation de voiture de location.,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Barcelone.",cancellation,car_rental,fr
+Je dois annuler la location prévue pour mon séjour.,cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Le Caire.,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Rome.,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Tunis.",cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Dubaï.,cancellation,car_rental,fr
+I want to cancel my flight ticket to Paris.,cancellation,flight,en
+How can I cancel my flight to Rome?,cancellation,flight,en
+I can no longer travel and need to cancel my flight booking.,cancellation,flight,en
+Could you cancel my plane ticket to Istanbul?,cancellation,flight,en
+I would like to request a flight cancellation.,cancellation,flight,en
+I will not be flying to Barcelona after all.,cancellation,flight,en
+I need to cancel my air travel reservation.,cancellation,flight,en
+I want to cancel my flight ticket to Cairo.,cancellation,flight,en
+How can I cancel my flight to Paris?,cancellation,flight,en
+Could you cancel my plane ticket to London?,cancellation,flight,en
+I will not be flying to Tunis after all.,cancellation,flight,en
+I want to cancel my flight ticket to Dubai.,cancellation,flight,en
+How can I cancel my flight to Cairo?,cancellation,flight,en
+I want to cancel my hotel reservation in Paris.,cancellation,hotel,en
+How do I cancel the room I booked in Rome?,cancellation,hotel,en
+I no longer want to stay at this hotel.,cancellation,hotel,en
+"Can you cancel my room booking, please?",cancellation,hotel,en
+I need to cancel my hotel nights in Tunis.,cancellation,hotel,en
+I changed hotels and want to cancel the first one.,cancellation,hotel,en
+Please cancel my accommodation in Dubai.,cancellation,hotel,en
+I want to cancel my hotel reservation in Cairo.,cancellation,hotel,en
+How do I cancel the room I booked in Paris?,cancellation,hotel,en
+I need to cancel my hotel nights in Istanbul.,cancellation,hotel,en
+Please cancel my accommodation in Barcelona.,cancellation,hotel,en
+I want to cancel my hotel reservation in Dubai.,cancellation,hotel,en
+How do I cancel the room I booked in Cairo?,cancellation,hotel,en
+I would like to cancel my organized trip to Tunisia.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Italy?,cancellation,organized_trip,en
+I can no longer join the tour.,cancellation,organized_trip,en
+Could you cancel my travel package?,cancellation,organized_trip,en
+I want to call off my trip to Japan.,cancellation,organized_trip,en
+I would like to request cancellation of my stay.,cancellation,organized_trip,en
+I need to cancel my planned vacation in Greece.,cancellation,organized_trip,en
+I would like to cancel my organized trip to Egypt.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Tunisia?,cancellation,organized_trip,en
+I want to call off my trip to Turkey.,cancellation,organized_trip,en
+I need to cancel my planned vacation in Spain.,cancellation,organized_trip,en
+I would like to cancel my organized trip to Greece.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Egypt?,cancellation,organized_trip,en
+I want to cancel my car rental in Paris.,cancellation,car_rental,en
+How can I cancel the vehicle I booked?,cancellation,car_rental,en
+I no longer need a car in London.,cancellation,car_rental,en
+Could you cancel my rental car reservation?,cancellation,car_rental,en
+I would like to remove my car rental booking.,cancellation,car_rental,en
+I will not be renting a car in Barcelona after all.,cancellation,car_rental,en
+I need to cancel the car hire for my stay.,cancellation,car_rental,en
+I want to cancel my car rental in Cairo.,cancellation,car_rental,en
+I no longer need a car in Rome.,cancellation,car_rental,en
+I will not be renting a car in Tunis after all.,cancellation,car_rental,en
+I want to cancel my car rental in Dubai.,cancellation,car_rental,en
+أريد إلغاء تذكرة الطيران إلى باريس.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى روما؟,cancellation,flight,ar
+لم أعد أستطيع السفر وأريد إلغاء حجز الرحلة.,cancellation,flight,ar
+هل يمكنكم إلغاء تذكرتي إلى إسطنبول؟,cancellation,flight,ar
+أرغب في تقديم طلب لإلغاء رحلتي.,cancellation,flight,ar
+لن أسافر إلى برشلونة في النهاية.,cancellation,flight,ar
+يجب علي إلغاء حجز السفر بالطائرة.,cancellation,flight,ar
+أريد إلغاء تذكرة الطيران إلى القاهرة.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى باريس؟,cancellation,flight,ar
+هل يمكنكم إلغاء تذكرتي إلى لندن؟,cancellation,flight,ar
+لن أسافر إلى تونس في النهاية.,cancellation,flight,ar
+أريد إلغاء تذكرة الطيران إلى دبي.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى القاهرة؟,cancellation,flight,ar
+أريد إلغاء حجز الفندق في باريس.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في روما؟,cancellation,hotel,ar
+لم أعد أرغب في الإقامة في هذا الفندق.,cancellation,hotel,ar
+هل يمكنكم إلغاء حجز الغرفة؟,cancellation,hotel,ar
+أحتاج إلى إلغاء ليالي الإقامة في تونس.,cancellation,hotel,ar
+غيرت الفندق وأريد إلغاء الحجز الأول.,cancellation,hotel,ar
+يرجى إلغاء مكان إقامتي في دبي.,cancellation,hotel,ar
+أريد إلغاء حجز الفندق في القاهرة.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في باريس؟,cancellation,hotel,ar
+أحتاج إلى إلغاء ليالي الإقامة في إسطنبول.,cancellation,hotel,ar
+يرجى إلغاء مكان إقامتي في برشلونة.,cancellation,hotel,ar
+أريد إلغاء حجز الفندق في دبي.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في القاهرة؟,cancellation,hotel,ar
+أرغب في إلغاء الرحلة المنظمة إلى تونس.,cancellation,organized_trip,ar
+كيف يمكنني إلغاء الإقامة التي حجزتها في إيطاليا؟,cancellation,organized_trip,ar
+لن أتمكن من المشاركة في الجولة السياحية.,cancellation,organized_trip,ar
+هل يمكنكم إلغاء باقة السفر؟,cancellation,organized_trip,ar
+أريد التراجع عن رحلتي إلى اليابان.,cancellation,organized_trip,ar
+أرغب في طلب إلغاء إقامتي.,cancellation,organized_trip,ar
+يجب أن ألغي العطلة المخطط لها في اليونان.,cancellation,organized_trip,ar
+أرغب في إلغاء الرحلة المنظمة إلى مصر.,cancellation,organized_trip,ar
+كيف يمكنني إلغاء الإقامة التي حجزتها في تونس؟,cancellation,organized_trip,ar
+أريد التراجع عن رحلتي إلى تركيا.,cancellation,organized_trip,ar
+يجب أن ألغي العطلة المخطط لها في إسبانيا.,cancellation,organized_trip,ar
+أرغب في إلغاء الرحلة المنظمة إلى اليونان.,cancellation,organized_trip,ar
+أريد إلغاء حجز استئجار السيارة في باريس.,cancellation,car_rental,ar
+كيف ألغي السيارة التي قمت بحجزها؟,cancellation,car_rental,ar
+لم أعد بحاجة إلى سيارة في لندن.,cancellation,car_rental,ar
+هل يمكنكم إلغاء حجز سيارة الإيجار؟,cancellation,car_rental,ar
+أرغب في إلغاء حجز السيارة.,cancellation,car_rental,ar
+لن أستأجر سيارة في برشلونة في النهاية.,cancellation,car_rental,ar
+يجب أن ألغي استئجار السيارة خلال إقامتي.,cancellation,car_rental,ar
+أريد إلغاء حجز استئجار السيارة في القاهرة.,cancellation,car_rental,ar
+لم أعد بحاجة إلى سيارة في روما.,cancellation,car_rental,ar
+لن أستأجر سيارة في تونس في النهاية.,cancellation,car_rental,ar
+أريد إلغاء حجز استئجار السيارة في دبي.,cancellation,car_rental,ar
+Nheb nelghi billet tayara l Paris.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Roma?,cancellation,flight,arabizi
+Ma3adech najem nséfér w n7eb n'annuli el vol.,cancellation,flight,arabizi
+Tnajemou tel8iw billet mte3i l Istanbul?,cancellation,flight,arabizi
+Nheb na3mel annulation lel vol.,cancellation,flight,arabizi
+Finalement manich bech nsefer l Barcelona.,cancellation,flight,arabizi
+Lazemni nelghi réservation avion.,cancellation,flight,arabizi
+Nheb n'annuli billet tayara l Cairo.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Paris?,cancellation,flight,arabizi
+Tnajemou t'annuliw billet mte3i l London?,cancellation,flight,arabizi
+Finalement menich bch nsefer l Tunis.,cancellation,flight,arabizi
+N7eb nelghi billet tayara l Dubai.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Cairo?,cancellation,flight,arabizi
+Nheb nelghi réservation hotel fi Paris.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli réservitha fi Roma?,cancellation,hotel,arabizi
+Ma3adech nheb no93od fel hotel hedha.,cancellation,hotel,arabizi
+Tnajemou t'annuliw réservation chambre?,cancellation,hotel,arabizi
+Lazemni nelghi les nuits fi hotel fi Tunis.,cancellation,hotel,arabizi
+Baddelet l'hotel w n7eb nelghi el réservation loula.,cancellation,hotel,arabizi
+Nheb annulation lel hébergement fi Dubai.,cancellation,hotel,arabizi
+Nheb nelghi réservation hotel fi Cairo.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli 7jaztha fi Paris?,cancellation,hotel,arabizi
+Lazemni nelghi les nuits fi hotel fi Istanbul.,cancellation,hotel,arabizi
+Nheb annulation lel hébergement fi Barcelona.,cancellation,hotel,arabizi
+Nheb nelghi réservation hotel fi Dubai.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli réservitha fi Cairo?,cancellation,hotel,arabizi
+Nheb nelghi voyage organisé l Tounes.,cancellation,organized_trip,arabizi
+Kifeh nél8i séjour elli réservitou fi Italia?,cancellation,organized_trip,arabizi
+Ma3adech najem nemchi lel circuit.,cancellation,organized_trip,arabizi
+Tnajemou tel8iw forfait voyage mte3i?,cancellation,organized_trip,arabizi
+Nheb netraja3 3al safra l Japon.,cancellation,organized_trip,arabizi
+Nheb na3mel annulation lel séjour.,cancellation,organized_trip,arabizi
+Lazemni nelghi vacances elli 5atatalhom fi Greece.,cancellation,organized_trip,arabizi
+Nheb nelghi voyage organisé l Maser.,cancellation,organized_trip,arabizi
+Kifeh nalghi séjour elli réservitou fi Tounes?,cancellation,organized_trip,arabizi
+Nheb netraja3 3al voyage l Turkia.,cancellation,organized_trip,arabizi
+Lazemni nelghi vacances elli programmithom fi Espagne.,cancellation,organized_trip,arabizi
+Nheb nelghi voyage organisé l Greece.,cancellation,organized_trip,arabizi
+Nheb nelghi location karhba fi Paris.,cancellation,car_rental,arabizi
+Kifeh nalghi voiture elli réservitha?,cancellation,car_rental,arabizi
+Me3adech 7achti b karhba fi London.,cancellation,car_rental,arabizi
+Tnajemou télghiw réservation voiture?,cancellation,car_rental,arabizi
+Nheb nfasa5 el réservation mta3 location.,cancellation,car_rental,arabizi
+Finalement menich bech nekri karhba fi Barcelona.,cancellation,car_rental,arabizi
+Lazemni nelghi location mta3 séjour.,cancellation,car_rental,arabizi
+N7eb nelghi location karhba fi Cairo.,cancellation,car_rental,arabizi
+Ma3adech ne7tej karhba fi Roma.,cancellation,car_rental,arabizi
+Finalement manich bech nékri karhba fi Tunis.,cancellation,car_rental,arabizi
+Nheb nelghi location karhba fi Dubai.,cancellation,car_rental,arabizi
+Je souhaite annuler mon billet d'avion pour Paris s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Rome s'il vous plaît,cancellation,flight,fr
+Je ne peux plus voyager et je veux supprimer ma réservation de vol s'il vous plaît,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Istanbul s'il vous plaît,cancellation,flight,fr
+J'aimerais demander l'annulation de mon vol s'il vous plaît,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Barcelone s'il vous plaît",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Dubaï s'il vous plaît,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Le Caire s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Paris s'il vous plaît,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Londres s'il vous plaît,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Tunis s'il vous plaît",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Barcelone s'il vous plaît,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Dubaï s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Le Caire s'il vous plaît,cancellation,flight,fr
+Je voudrais annuler ma réservation d'hôtel à Paris s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Rome s'il vous plaît,cancellation,hotel,fr
+Je ne souhaite plus séjourner dans cet hôtel s'il vous plaît,cancellation,hotel,fr
+Pouvez-vous supprimer ma réservation de chambre s'il vous plaît,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Tunis s'il vous plaît,cancellation,hotel,fr
+"Finalement, j'ai changé d'hôtel et je veux annuler le premier s'il vous plaît",cancellation,hotel,fr
+Merci d'annuler mon hébergement à Dubaï s'il vous plaît,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Le Caire s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Paris s'il vous plaît,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Istanbul s'il vous plaît,cancellation,hotel,fr
+Merci d'annuler mon hébergement à Barcelone s'il vous plaît,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Dubaï s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Le Caire s'il vous plaît,cancellation,hotel,fr
+Je souhaite annuler mon voyage organisé en Tunisie s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Italie s'il vous plaît,cancellation,organized_trip,fr
+Je ne pourrai finalement pas participer au circuit s'il vous plaît,cancellation,organized_trip,fr
+Pouvez-vous annuler mon forfait touristique s'il vous plaît,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Japon s'il vous plaît,cancellation,organized_trip,fr
+J'aimerais obtenir l'annulation de mon séjour s'il vous plaît,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Grèce s'il vous plaît,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Égypte s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Tunisie s'il vous plaît,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Turquie s'il vous plaît,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Espagne s'il vous plaît,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Grèce s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Égypte s'il vous plaît,cancellation,organized_trip,fr
+Je veux annuler ma location de voiture à Paris s'il vous plaît,cancellation,car_rental,fr
+Comment annuler le véhicule que j'ai réservé s'il vous plaît,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Londres s'il vous plaît,cancellation,car_rental,fr
+Pouvez-vous annuler ma réservation de véhicule s'il vous plaît,cancellation,car_rental,fr
+Je souhaite supprimer ma réservation de voiture de location s'il vous plaît,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Barcelone s'il vous plaît",cancellation,car_rental,fr
+Je dois annuler la location prévue pour mon séjour s'il vous plaît,cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Le Caire s'il vous plaît,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Rome s'il vous plaît,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Tunis s'il vous plaît",cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Dubaï s'il vous plaît,cancellation,car_rental,fr

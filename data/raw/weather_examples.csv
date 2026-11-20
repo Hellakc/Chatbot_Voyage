@@ -1,0 +1,251 @@
+text,intent,sub_intent,language
+Quelle est la météo actuelle à Paris ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Rome ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Londres aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Istanbul actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Tunis maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Barcelone en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Dubaï ?,weather,current_weather,fr
+Quelle est la météo actuelle à Le Caire ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Paris ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Rome aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Londres actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Istanbul maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Tunis en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Barcelone ?,weather,current_weather,fr
+Quelle est la météo actuelle à Dubaï ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Le Caire ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Paris aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Rome actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Londres maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Istanbul en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Tunis ?,weather,current_weather,fr
+Quel temps fera-t-il à Paris demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Rome cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Londres.,weather,weather_forecast,fr
+Quel temps est prévu à Istanbul pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Tunis dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Barcelone pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Dubaï la semaine prochaine ?,weather,weather_forecast,fr
+Quel temps fera-t-il à Le Caire demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Paris cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Rome.,weather,weather_forecast,fr
+Quel temps est prévu à Londres pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Istanbul dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Tunis pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Barcelone la semaine prochaine ?,weather,weather_forecast,fr
+Quel temps fera-t-il à Dubaï demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Le Caire cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Paris.,weather,weather_forecast,fr
+Quel temps est prévu à Rome pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Londres dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Istanbul pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Tunis la semaine prochaine ?,weather,weather_forecast,fr
+Quelle météo est prévue à Paris le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Rome le 3 avril ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Londres pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Istanbul le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Tunis à une date précise : 20 octobre ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Barcelone le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Dubaï le 14 février.,weather,weather_by_date,fr
+Quelle météo est prévue à Le Caire le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Paris le 12 mars ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Rome pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Londres le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Istanbul à une date précise : 7 septembre ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Tunis le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Barcelone le 5 novembre.,weather,weather_by_date,fr
+Quelle météo est prévue à Dubaï le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Le Caire le 30 juillet ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Paris pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Rome le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Londres à une date précise : 18 juin ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Istanbul le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Tunis le 20 octobre.,weather,weather_by_date,fr
+What is the current weather in Paris?,weather,current_weather,en
+What is it like outside in Rome right now?,weather,current_weather,en
+Can you give me today's weather conditions in London?,weather,current_weather,en
+Is it hot in Istanbul at the moment?,weather,current_weather,en
+I would like to know the temperature in Tunis now.,weather,current_weather,en
+Is it windy or rainy in Barcelona right now?,weather,current_weather,en
+How is the weather in Dubai today?,weather,current_weather,en
+What is the current weather in Cairo?,weather,current_weather,en
+What is it like outside in Paris right now?,weather,current_weather,en
+Can you give me today's weather conditions in Rome?,weather,current_weather,en
+Is it hot in London at the moment?,weather,current_weather,en
+I would like to know the temperature in Istanbul now.,weather,current_weather,en
+Is it windy or rainy in Tunis right now?,weather,current_weather,en
+How is the weather in Barcelona today?,weather,current_weather,en
+What is the current weather in Dubai?,weather,current_weather,en
+What is it like outside in Cairo right now?,weather,current_weather,en
+Can you give me today's weather conditions in Paris?,weather,current_weather,en
+Is it hot in Rome at the moment?,weather,current_weather,en
+I would like to know the temperature in London now.,weather,current_weather,en
+Is it windy or rainy in Istanbul right now?,weather,current_weather,en
+How is the weather in Tunis today?,weather,current_weather,en
+What will the weather be like in Paris tomorrow?,weather,weather_forecast,en
+Will it rain in Rome this week?,weather,weather_forecast,en
+I would like to check the weather forecast for London.,weather,weather_forecast,en
+What is the forecast for Istanbul this weekend?,weather,weather_forecast,en
+Will it be sunny in Tunis over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Barcelona for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Dubai next week?,weather,weather_forecast,en
+What will the weather be like in Cairo tomorrow?,weather,weather_forecast,en
+Will it rain in Paris this week?,weather,weather_forecast,en
+I would like to check the weather forecast for Rome.,weather,weather_forecast,en
+What is the forecast for London this weekend?,weather,weather_forecast,en
+Will it be sunny in Istanbul over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Tunis for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Barcelona next week?,weather,weather_forecast,en
+What will the weather be like in Dubai tomorrow?,weather,weather_forecast,en
+Will it rain in Cairo this week?,weather,weather_forecast,en
+I would like to check the weather forecast for Paris.,weather,weather_forecast,en
+What is the forecast for Rome this weekend?,weather,weather_forecast,en
+Will it be sunny in London over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Istanbul for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Tunis next week?,weather,weather_forecast,en
+What will the weather be in Paris on December 25?,weather,weather_by_date,en
+What is the forecast for Rome on April 3?,weather,weather_by_date,en
+I want to know the weather in London on January 1st.,weather,weather_by_date,en
+Will it rain in Istanbul on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for Tunis on October 20?,weather,weather_by_date,en
+What will the weather conditions be in Barcelona on August 10?,weather,weather_by_date,en
+Will it be cold in Dubai on February 14?,weather,weather_by_date,en
+What will the weather be in Cairo on December 25?,weather,weather_by_date,en
+What is the forecast for Paris on March 12?,weather,weather_by_date,en
+I want to know the weather in Rome on January 1st.,weather,weather_by_date,en
+Will it rain in London on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for Istanbul on September 7?,weather,weather_by_date,en
+What will the weather conditions be in Tunis on August 10?,weather,weather_by_date,en
+Will it be cold in Barcelona on November 5?,weather,weather_by_date,en
+What will the weather be in Dubai on December 25?,weather,weather_by_date,en
+What is the forecast for Cairo on July 30?,weather,weather_by_date,en
+I want to know the weather in Paris on January 1st.,weather,weather_by_date,en
+Will it rain in Rome on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for London on June 18?,weather,weather_by_date,en
+What will the weather conditions be in Istanbul on August 10?,weather,weather_by_date,en
+Will it be cold in Tunis on October 20?,weather,weather_by_date,en
+ما حالة الطقس الحالية في باريس؟,weather,current_weather,ar
+كيف هو الطقس الآن في روما؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في لندن؟,weather,current_weather,ar
+هل الجو حار في إسطنبول حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في تونس الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في برشلونة في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في دبي؟,weather,current_weather,ar
+ما حالة الطقس الحالية في القاهرة؟,weather,current_weather,ar
+كيف هو الطقس الآن في باريس؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في روما؟,weather,current_weather,ar
+هل الجو حار في لندن حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في إسطنبول الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في تونس في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في برشلونة؟,weather,current_weather,ar
+ما حالة الطقس الحالية في دبي؟,weather,current_weather,ar
+كيف هو الطقس الآن في القاهرة؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في باريس؟,weather,current_weather,ar
+هل الجو حار في روما حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في لندن الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في إسطنبول في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في تونس؟,weather,current_weather,ar
+كيف سيكون الطقس في باريس غداً؟,weather,weather_forecast,ar
+هل ستمطر في روما هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في لندن.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في إسطنبول خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في تونس خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في برشلونة صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في دبي الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في القاهرة غداً؟,weather,weather_forecast,ar
+هل ستمطر في باريس هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في روما.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في لندن خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في إسطنبول خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في تونس صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في برشلونة الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في دبي غداً؟,weather,weather_forecast,ar
+هل ستمطر في القاهرة هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في باريس.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في روما خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في لندن خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في إسطنبول صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في تونس الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في باريس يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في روما بتاريخ 3 أبريل؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في لندن يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في إسطنبول يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في تونس ليوم 20 أكتوبر؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في برشلونة يوم 10 أغسطس؟,weather,weather_by_date,ar
+هل سيكون الجو بارداً في دبي بتاريخ 14 فبراير؟,weather,weather_by_date,ar
+كيف سيكون الطقس في القاهرة يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في باريس بتاريخ 12 مارس؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في روما يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في لندن يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في إسطنبول ليوم 7 سبتمبر؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في تونس يوم 10 أغسطس؟,weather,weather_by_date,ar
+هل سيكون الجو بارداً في برشلونة بتاريخ 5 نوفمبر؟,weather,weather_by_date,ar
+كيف سيكون الطقس في دبي يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في القاهرة بتاريخ 30 يوليو؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في باريس يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في روما يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في لندن ليوم 18 يونيو؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في إسطنبول يوم 10 أغسطس؟,weather,weather_by_date,ar
+Chnowa el météo tawa fi Paris?,weather,current_weather,arabizi
+Kifeh el jaw taw fi Roma?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi London?,weather,current_weather,arabizi
+El jaw s5oun tawa fi Istanbul?,weather,current_weather,arabizi
+N7eb na3ref température tawa fi Tunis.,weather,current_weather,arabizi
+Fama ri7 wala chté fi Barcelona tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Dubai?,weather,current_weather,arabizi
+Chnowa el météo tawa fi Cairo?,weather,current_weather,arabizi
+Kifeh el jaw tawa fi Paris?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi Roma?,weather,current_weather,arabizi
+El jaw s5oun tawa fi London?,weather,current_weather,arabizi
+Nheb na3ref température tawa fi Istanbul.,weather,current_weather,arabizi
+Fama ri7 wala chté fi Tunis tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Barcelona?,weather,current_weather,arabizi
+Chnowa el météo tawa fi Dubai?,weather,current_weather,arabizi
+Kifeh el jaw taw fi Cairo?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi Paris?,weather,current_weather,arabizi
+El jaw s5oun tawa fi Roma?,weather,current_weather,arabizi
+Nheb na3ref température tawa fi London.,weather,current_weather,arabizi
+Fama ri7 wala chte fi Istanbul tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Tunis?,weather,current_weather,arabizi
+Chnowa el jaw ghodwa fi Paris?,weather,weather_forecast,arabizi
+Bech tssob el chté fi Roma semaine hedhi?,weather,weather_forecast,arabizi
+N7eb nchouf prévisions météo mta3 London.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi Istanbul?,weather,weather_forecast,arabizi
+Bech tkoun fama chames fi Tunis les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Barcelona?,weather,weather_forecast,arabizi
+El température bech tahbet fi Dubai semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el jaw ghodwa fi Cairo?,weather,weather_forecast,arabizi
+Bech tsob el chte fi Paris semaine hedhi?,weather,weather_forecast,arabizi
+Nheb nchouf prévisions météo mta3 Roma.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi London?,weather,weather_forecast,arabizi
+Bech tkoun fama chams fi Istanbul les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Tunis?,weather,weather_forecast,arabizi
+El température bech ton9oss fi Barcelona semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el jaw ghodwa fi Dubai?,weather,weather_forecast,arabizi
+Bech tsob el chté fi Cairo semaine hedhi?,weather,weather_forecast,arabizi
+Nheb nchouf prévisions météo mta3 Paris.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi Roma?,weather,weather_forecast,arabizi
+Bech tkoun fama chams fi London les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Istanbul?,weather,weather_forecast,arabizi
+El température bech tahbet fi Tunis semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el météo fi Paris nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el jaw fi Roma nhar 3 avril?,weather,weather_by_date,arabizi
+Nheb na3ref météo fi London nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi Istanbul nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi Tunis lel date 20 octobre?,weather,weather_by_date,arabizi
+Chnowa el jaw fi Barcelona nhar 10 août?,weather,weather_by_date,arabizi
+Bech ykoun el ta9ess bered fi Dubai nhar 14 février?,weather,weather_by_date,arabizi
+Chnowa el météo fi Cairo nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el ta9ess fi Paris nhar 12 mars?,weather,weather_by_date,arabizi
+Nheb na3ref el ta9es fi Roma nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi London nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi Istanbul lel date 7 septembre?,weather,weather_by_date,arabizi
+Chnowa el ta9es fi Tunis nhar 10 août?,weather,weather_by_date,arabizi
+Bech ykoun el ta9es bared fi Barcelona nhar 5 novembre?,weather,weather_by_date,arabizi
+Chnowa el météo fi Dubai nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el ta9es fi Cairo nhar 30 juillet?,weather,weather_by_date,arabizi
+Nheb na3ref météo fi Paris nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi Roma nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi London lel date 18 juin?,weather,weather_by_date,arabizi
+Chnowa el jaw fi Istanbul nhar 10 août?,weather,weather_by_date,arabizi

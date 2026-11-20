@@ -1,0 +1,251 @@
+text,intent,sub_intent,language
+Quels sont les plats traditionnels de Tunisie ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Italie.,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Maroc ?,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Turquie ?,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Japon ?,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Espagne.,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Grèce ?,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Égypte ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Tunisie.,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Italie ?,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Maroc ?,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Turquie ?,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Japon.,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Espagne ?,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Grèce ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Égypte.,gastronomy,traditional_food,fr
+Quelles sont les spécialités locales de Tunisie ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Italie ?,gastronomy,local_specialties,fr
+Quelles spécialités trouve-t-on dans la région de Londres ?,gastronomy,local_specialties,fr
+Je cherche les plats propres à Turquie.,gastronomy,local_specialties,fr
+Que peut-on manger de particulier à Tunis ?,gastronomy,local_specialties,fr
+Quelles recettes sont célèbres dans cette région ?,gastronomy,local_specialties,fr
+Quels sont les produits culinaires emblématiques de Grèce ?,gastronomy,local_specialties,fr
+Quelles sont les spécialités locales de Égypte ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Tunisie ?,gastronomy,local_specialties,fr
+Quelles spécialités trouve-t-on dans la région de Rome ?,gastronomy,local_specialties,fr
+Je cherche les plats propres à Maroc.,gastronomy,local_specialties,fr
+Que peut-on manger de particulier à Istanbul ?,gastronomy,local_specialties,fr
+Quels sont les produits culinaires emblématiques de Espagne ?,gastronomy,local_specialties,fr
+Quelles sont les spécialités locales de Grèce ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Égypte ?,gastronomy,local_specialties,fr
+Que me conseillez-vous de manger en Tunisie ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Rome ?,gastronomy,food_recommendations,fr
+Je cherche un bon plat à goûter à Londres.,gastronomy,food_recommendations,fr
+Pouvez-vous me recommander quelque chose de typique ?,gastronomy,food_recommendations,fr
+Qu'est-ce que vous me suggérez de commander à Tunis ?,gastronomy,food_recommendations,fr
+"Je ne connais pas la cuisine locale, que me conseillez-vous ?",gastronomy,food_recommendations,fr
+Quels aliments valent la peine d'être goûtés en Grèce ?,gastronomy,food_recommendations,fr
+Que me conseillez-vous de manger en Égypte ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Paris ?,gastronomy,food_recommendations,fr
+Je cherche un bon plat à goûter à Rome.,gastronomy,food_recommendations,fr
+Qu'est-ce que vous me suggérez de commander à Istanbul ?,gastronomy,food_recommendations,fr
+Quels aliments valent la peine d'être goûtés en Espagne ?,gastronomy,food_recommendations,fr
+Que me conseillez-vous de manger en Grèce ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Le Caire ?,gastronomy,food_recommendations,fr
+Quelles sont les habitudes culinaires en Tunisie ?,gastronomy,food_culture,fr
+À quelle heure les habitants prennent-ils généralement leurs repas en Italie ?,gastronomy,food_culture,fr
+Comment se déroule un repas traditionnel en Maroc ?,gastronomy,food_culture,fr
+Quelles traditions sont liées à la nourriture en Turquie ?,gastronomy,food_culture,fr
+Quels plats sont servis pendant les fêtes en Japon ?,gastronomy,food_culture,fr
+Pouvez-vous expliquer la culture gastronomique de Espagne ?,gastronomy,food_culture,fr
+Quelle place occupe le repas familial en Grèce ?,gastronomy,food_culture,fr
+Quelles sont les habitudes culinaires en Égypte ?,gastronomy,food_culture,fr
+À quelle heure les habitants prennent-ils généralement leurs repas en Tunisie ?,gastronomy,food_culture,fr
+Comment se déroule un repas traditionnel en Italie ?,gastronomy,food_culture,fr
+Quelles traditions sont liées à la nourriture en Maroc ?,gastronomy,food_culture,fr
+Quels plats sont servis pendant les fêtes en Turquie ?,gastronomy,food_culture,fr
+Pouvez-vous expliquer la culture gastronomique de Japon ?,gastronomy,food_culture,fr
+Quelle place occupe le repas familial en Espagne ?,gastronomy,food_culture,fr
+Quelles sont les habitudes culinaires en Grèce ?,gastronomy,food_culture,fr
+What are the traditional dishes of Tunisia?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Italy.,gastronomy,traditional_food,en
+Which dish best represents the food of Morocco?,gastronomy,traditional_food,en
+What do people traditionally eat in Turkey?,gastronomy,traditional_food,en
+Can you name some typical recipes from Japan?,gastronomy,traditional_food,en
+Tell me about the classic dishes of Spain.,gastronomy,traditional_food,en
+Which foods should I try to experience Greece's cuisine?,gastronomy,traditional_food,en
+What are the traditional dishes of Egypt?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Tunisia.,gastronomy,traditional_food,en
+Which dish best represents the food of Italy?,gastronomy,traditional_food,en
+What do people traditionally eat in Morocco?,gastronomy,traditional_food,en
+Can you name some typical recipes from Turkey?,gastronomy,traditional_food,en
+Tell me about the classic dishes of Japan.,gastronomy,traditional_food,en
+Which foods should I try to experience Spain's cuisine?,gastronomy,traditional_food,en
+What are the traditional dishes of Greece?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Egypt.,gastronomy,traditional_food,en
+What are the local specialties of Tunisia?,gastronomy,local_specialties,en
+Which food or product is typical of Italy?,gastronomy,local_specialties,en
+What specialties can I find in London?,gastronomy,local_specialties,en
+I am looking for dishes that are unique to Turkey.,gastronomy,local_specialties,en
+What special food should I try in Tunis?,gastronomy,local_specialties,en
+Which recipes are famous in this region?,gastronomy,local_specialties,en
+What are the signature food products of Greece?,gastronomy,local_specialties,en
+What are the local specialties of Egypt?,gastronomy,local_specialties,en
+Which food or product is typical of Tunisia?,gastronomy,local_specialties,en
+What specialties can I find in Rome?,gastronomy,local_specialties,en
+I am looking for dishes that are unique to Morocco.,gastronomy,local_specialties,en
+What special food should I try in Istanbul?,gastronomy,local_specialties,en
+What are the signature food products of Spain?,gastronomy,local_specialties,en
+What are the local specialties of Greece?,gastronomy,local_specialties,en
+Which food or product is typical of Egypt?,gastronomy,local_specialties,en
+What food would you recommend in Tunisia?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Rome?,gastronomy,food_recommendations,en
+I am looking for a good local dish to try in London.,gastronomy,food_recommendations,en
+Can you recommend something traditional?,gastronomy,food_recommendations,en
+What should I order when I visit Tunis?,gastronomy,food_recommendations,en
+I am not familiar with the local cuisine; what do you suggest?,gastronomy,food_recommendations,en
+What foods are worth tasting in Greece?,gastronomy,food_recommendations,en
+What food would you recommend in Egypt?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Paris?,gastronomy,food_recommendations,en
+I am looking for a good local dish to try in Rome.,gastronomy,food_recommendations,en
+What should I order when I visit Istanbul?,gastronomy,food_recommendations,en
+What foods are worth tasting in Spain?,gastronomy,food_recommendations,en
+What food would you recommend in Greece?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Cairo?,gastronomy,food_recommendations,en
+What are the eating habits in Tunisia?,gastronomy,food_culture,en
+What time do people usually have meals in Italy?,gastronomy,food_culture,en
+What is a traditional meal like in Morocco?,gastronomy,food_culture,en
+Which food traditions are important in Turkey?,gastronomy,food_culture,en
+What dishes are served during celebrations in Japan?,gastronomy,food_culture,en
+Can you explain the food culture of Spain?,gastronomy,food_culture,en
+How important are family meals in Greece?,gastronomy,food_culture,en
+What are the eating habits in Egypt?,gastronomy,food_culture,en
+What time do people usually have meals in Tunisia?,gastronomy,food_culture,en
+What is a traditional meal like in Italy?,gastronomy,food_culture,en
+Which food traditions are important in Morocco?,gastronomy,food_culture,en
+What dishes are served during celebrations in Turkey?,gastronomy,food_culture,en
+Can you explain the food culture of Japan?,gastronomy,food_culture,en
+How important are family meals in Spain?,gastronomy,food_culture,en
+What are the eating habits in Greece?,gastronomy,food_culture,en
+ما هي الأطباق التقليدية في تونس؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في إيطاليا.,gastronomy,traditional_food,ar
+ما الطبق الذي يمثل مطبخ المغرب؟,gastronomy,traditional_food,ar
+ماذا يأكل الناس عادة في تركيا؟,gastronomy,traditional_food,ar
+هل يمكنك ذكر بعض الوصفات التقليدية في اليابان؟,gastronomy,traditional_food,ar
+حدثني عن أشهر الأكلات القديمة في إسبانيا.,gastronomy,traditional_food,ar
+ما الأطباق التي يجب تذوقها للتعرف على اليونان؟,gastronomy,traditional_food,ar
+ما هي الأطباق التقليدية في مصر؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في تونس.,gastronomy,traditional_food,ar
+ما الطبق الذي يمثل مطبخ إيطاليا؟,gastronomy,traditional_food,ar
+ماذا يأكل الناس عادة في المغرب؟,gastronomy,traditional_food,ar
+هل يمكنك ذكر بعض الوصفات التقليدية في تركيا؟,gastronomy,traditional_food,ar
+حدثني عن أشهر الأكلات القديمة في اليابان.,gastronomy,traditional_food,ar
+ما الأطباق التي يجب تذوقها للتعرف على إسبانيا؟,gastronomy,traditional_food,ar
+ما هي الأطباق التقليدية في اليونان؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في مصر.,gastronomy,traditional_food,ar
+ما هي أشهر التخصصات المحلية في تونس؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به إيطاليا؟,gastronomy,local_specialties,ar
+ما الأكلات المميزة التي يمكن إيجادها في لندن؟,gastronomy,local_specialties,ar
+أبحث عن أطباق خاصة بـ تركيا.,gastronomy,local_specialties,ar
+ماذا يمكن أن أتذوق من أكلات مميزة في تونس؟,gastronomy,local_specialties,ar
+ما الوصفات المشهورة في هذه المنطقة؟,gastronomy,local_specialties,ar
+ما المنتجات الغذائية المعروفة في اليونان؟,gastronomy,local_specialties,ar
+ما هي أشهر التخصصات المحلية في مصر؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به تونس؟,gastronomy,local_specialties,ar
+ما الأكلات المميزة التي يمكن إيجادها في روما؟,gastronomy,local_specialties,ar
+أبحث عن أطباق خاصة بـ المغرب.,gastronomy,local_specialties,ar
+ماذا يمكن أن أتذوق من أكلات مميزة في إسطنبول؟,gastronomy,local_specialties,ar
+ما المنتجات الغذائية المعروفة في إسبانيا؟,gastronomy,local_specialties,ar
+ما هي أشهر التخصصات المحلية في اليونان؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به مصر؟,gastronomy,local_specialties,ar
+بماذا تنصحني أن آكل في تونس؟,gastronomy,food_recommendations,ar
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في روما؟,gastronomy,food_recommendations,ar
+أبحث عن طبق محلي لذيذ في لندن.,gastronomy,food_recommendations,ar
+هل يمكنك اقتراح أكلة تقليدية؟,gastronomy,food_recommendations,ar
+ماذا تقترح أن أطلب في تونس؟,gastronomy,food_recommendations,ar
+لا أعرف المطبخ المحلي، ماذا تنصحني؟,gastronomy,food_recommendations,ar
+ما الأطعمة التي تستحق التجربة في اليونان؟,gastronomy,food_recommendations,ar
+بماذا تنصحني أن آكل في مصر؟,gastronomy,food_recommendations,ar
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في باريس؟,gastronomy,food_recommendations,ar
+أبحث عن طبق محلي لذيذ في روما.,gastronomy,food_recommendations,ar
+ماذا تقترح أن أطلب في إسطنبول؟,gastronomy,food_recommendations,ar
+ما الأطعمة التي تستحق التجربة في إسبانيا؟,gastronomy,food_recommendations,ar
+بماذا تنصحني أن آكل في اليونان؟,gastronomy,food_recommendations,ar
+ما هي العادات الغذائية في تونس؟,gastronomy,food_culture,ar
+في أي وقت يتناول السكان وجباتهم عادة في إيطاليا؟,gastronomy,food_culture,ar
+كيف تكون الوجبة التقليدية في المغرب؟,gastronomy,food_culture,ar
+ما التقاليد المرتبطة بالطعام في تركيا؟,gastronomy,food_culture,ar
+ما الأطباق التي تقدم في الأعياد في اليابان؟,gastronomy,food_culture,ar
+هل يمكنك شرح ثقافة الطعام في إسبانيا؟,gastronomy,food_culture,ar
+ما أهمية الوجبات العائلية في اليونان؟,gastronomy,food_culture,ar
+ما هي العادات الغذائية في مصر؟,gastronomy,food_culture,ar
+في أي وقت يتناول السكان وجباتهم عادة في تونس؟,gastronomy,food_culture,ar
+كيف تكون الوجبة التقليدية في إيطاليا؟,gastronomy,food_culture,ar
+ما التقاليد المرتبطة بالطعام في المغرب؟,gastronomy,food_culture,ar
+ما الأطباق التي تقدم في الأعياد في تركيا؟,gastronomy,food_culture,ar
+هل يمكنك شرح ثقافة الطعام في اليابان؟,gastronomy,food_culture,ar
+ما أهمية الوجبات العائلية في إسبانيا؟,gastronomy,food_culture,ar
+ما هي العادات الغذائية في اليونان؟,gastronomy,food_culture,ar
+Chnowa el mekla etta9lidiya fi Tounes?,gastronomy,traditional_food,arabizi
+Nheb nektachef el cuisine traditionnelle mta3 Italia.,gastronomy,traditional_food,arabizi
+Chnowa el plat ely ymathel el Maroc?,gastronomy,traditional_food,arabizi
+Chnowa yeklou fel 3ada fi Turkia?,gastronomy,traditional_food,arabizi
+A3tini asami meklet traditionnelles fi Japon.,gastronomy,traditional_food,arabizi
+Nheb na3ref el makla el 9dima mta3 Espagne.,gastronomy,traditional_food,arabizi
+Chnowa lezemni nthou9 bech nektachef cuisine Greece?,gastronomy,traditional_food,arabizi
+Chnowa el mekla etta9lidiya fi Maser?,gastronomy,traditional_food,arabizi
+Nheb néktachef el cuisine traditionnelle mta3 Tounes.,gastronomy,traditional_food,arabizi
+Chnowa el plat ely ymathel Italia?,gastronomy,traditional_food,arabizi
+Chnowa yeklou fel 3ada fi Maroc?,gastronomy,traditional_food,arabizi
+A3tini asemi meklet traditionnelles fi Turkia.,gastronomy,traditional_food,arabizi
+N7eb na3ref el mekla el 9dima mta3 Japon.,gastronomy,traditional_food,arabizi
+Chnowa lezim nthou9 bech nektachef el cuisine Espagne?,gastronomy,traditional_food,arabizi
+Chnowa el mekla etta9lideya fi Greece?,gastronomy,traditional_food,arabizi
+Nheb néktachef el cuisine traditionnelle mta3 Masr.,gastronomy,traditional_food,arabizi
+Chnowa achher spécialités locales fi Tounes?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Italia fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa najem nal9a méklet spéciales fi Maroc?,gastronomy,local_specialties,arabizi
+Nlawwej 3la plats mawjoudin ken fi Turkia.,gastronomy,local_specialties,arabizi
+Chnowa fama mekla spéciale fi Tokyo?,gastronomy,local_specialties,arabizi
+Chnouma les recettes eli ma3roufin fi région hedhi?,gastronomy,local_specialties,arabizi
+Chnowa les produits culinaires elli mayzou Greece?,gastronomy,local_specialties,arabizi
+Chnowa achher spécialités locales fi Masr?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Tounes fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa najem nal9a mekla spéciales fi Roma?,gastronomy,local_specialties,arabizi
+Nlawwej 3la plats mawjoudin ken fel Maroc.,gastronomy,local_specialties,arabizi
+Chnowa fama mekla spéciale fi Istanbul?,gastronomy,local_specialties,arabizi
+Chnowa les produits culinaires elli mayzou Espagne?,gastronomy,local_specialties,arabizi
+Chnowa achher spécialités locales fi Greece?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Masr fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa tansa7ni nekel fi Tounes?,gastronomy,food_recommendations,arabizi
+Chnowa les plats elli lezem njarrabhom fi Roma?,gastronomy,food_recommendations,arabizi
+Nlawwej 3ala plat local behi fi Maroc.,gastronomy,food_recommendations,arabizi
+Tnajem ta9tara7 3leya mekla traditionnelle?,gastronomy,food_recommendations,arabizi
+Chnowa tensa7ni notlob ki nemchi l Tokyo?,gastronomy,food_recommendations,arabizi
+"Ma na3refch cuisine locale, chnowa تنصحني?",gastronomy,food_recommendations,arabizi
+Chnowa el mekla elli test7a9 njarabha fi Greece?,gastronomy,food_recommendations,arabizi
+Chnowa tansa7ni nekel fi Masr?,gastronomy,food_recommendations,arabizi
+Chnowa les plats elli lezem njarabhom fi Tunis?,gastronomy,food_recommendations,arabizi
+Nlawwej 3la plat local behi fi Roma.,gastronomy,food_recommendations,arabizi
+Chnowa tensa7ni notlob ki némchi l Istanbul?,gastronomy,food_recommendations,arabizi
+Chnowa el mekla elli test7a9 njarabha fi Espagne?,gastronomy,food_recommendations,arabizi
+Chnowa tansa7ni nakel fi Greece?,gastronomy,food_recommendations,arabizi
+Chnowa les habitudes alimentaires fi Tounes?,gastronomy,food_culture,arabizi
+Wa9tech yeklou la3bed fel 3ada fi Italia?,gastronomy,food_culture,arabizi
+Kifeh tkoun el wajba etta9lidiya fi Maroc?,gastronomy,food_culture,arabizi
+Chnowa les traditions elli 3andha 3ale9a bel mekla fi Turkia?,gastronomy,food_culture,arabizi
+Chnowa y7athrou lel 3id fi Japon?,gastronomy,food_culture,arabizi
+Tnajem tfassarli culture gastronomique mta3 Espagne?,gastronomy,food_culture,arabizi
+9addeh el repas m3a la famille mohem fi Greece?,gastronomy,food_culture,arabizi
+Chnowa les habitudes alimentaires fi Masr?,gastronomy,food_culture,arabizi
+Wa9tech yeklou la3bed fel 3ada fi Tounes?,gastronomy,food_culture,arabizi
+Kifeh tkoun el wajba etta9lidiya fi Italia?,gastronomy,food_culture,arabizi
+Chnowa les traditions elli 3andha 3ala9a bel mekla fi Maroc?,gastronomy,food_culture,arabizi
+Chnowa ya7dhrou lel 3id fi Turkia?,gastronomy,food_culture,arabizi
+Tnajem tfassarli culture gastronomique mta3 Japon?,gastronomy,food_culture,arabizi
+9addeh el repas m3a la famille mouhem fi Espagne?,gastronomy,food_culture,arabizi
+Chnowa les habitudes alimentaires fi Greece?,gastronomy,food_culture,arabizi
+Quels sont les plats traditionnels de Tunisie s'il vous plaît,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Italie s'il vous plaît,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Turquie s'il vous plaît,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Japon s'il vous plaît,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Espagne s'il vous plaît,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Grèce s'il vous plaît,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Égypte s'il vous plaît,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Tunisie s'il vous plaît,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Italie s'il vous plaît,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Turquie s'il vous plaît,gastronomy,traditional_food,fr

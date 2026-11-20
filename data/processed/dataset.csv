@@ -1,0 +1,1001 @@
+﻿text,intent,sub_intent,language
+Je voudrais réserver un vol pour Paris.,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Rome ?,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Londres.,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Istanbul ?,reservation,flight,fr
+"J'aimerais partir à Tunis demain, quelles places sont disponibles ?",reservation,flight,fr
+Il me faut une réservation d'avion pour Barcelone.,reservation,flight,fr
+Avez-vous des vols disponibles pour Dubaï cette semaine ?,reservation,flight,fr
+Je voudrais réserver un vol pour Le Caire.,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Paris ?,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Rome.,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Londres ?,reservation,flight,fr
+"J'aimerais partir à Istanbul demain, quelles places sont disponibles ?",reservation,flight,fr
+Il me faut une réservation d'avion pour Tunis.,reservation,flight,fr
+Je voudrais réserver une chambre à Paris.,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Rome ?,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Londres.,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Istanbul ?,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Tunis.,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Barcelone.,reservation,hotel,fr
+Je souhaite réserver une chambre avec petit-déjeuner à Dubaï.,reservation,hotel,fr
+Je voudrais réserver une chambre à Le Caire.,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Paris ?,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Rome.,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Londres ?,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Istanbul.,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Tunis.,reservation,hotel,fr
+Je voudrais organiser un séjour en Tunisie.,reservation,organized_trip,fr
+Pouvez-vous me proposer un circuit touristique en Italie ?,reservation,organized_trip,fr
+J'aimerais réserver un voyage organisé pour Maroc.,reservation,organized_trip,fr
+Je cherche un forfait voyage pour découvrir Turquie.,reservation,organized_trip,fr
+Est-il possible d'organiser un séjour en famille en Japon ?,reservation,organized_trip,fr
+Je souhaite partir une semaine en Espagne.,reservation,organized_trip,fr
+Avez-vous des offres de circuits pour Grèce ?,reservation,organized_trip,fr
+Je voudrais organiser un séjour en Égypte.,reservation,organized_trip,fr
+Pouvez-vous me proposer un circuit touristique en Tunisie ?,reservation,organized_trip,fr
+J'aimerais réserver un voyage organisé pour Italie.,reservation,organized_trip,fr
+Je cherche un forfait voyage pour découvrir Maroc.,reservation,organized_trip,fr
+Est-il possible d'organiser un séjour en famille en Turquie ?,reservation,organized_trip,fr
+Je souhaite partir une semaine en Japon.,reservation,organized_trip,fr
+Je voudrais louer une voiture à Paris.,reservation,car_rental,fr
+Est-il possible de réserver un véhicule à Rome ?,reservation,car_rental,fr
+Je cherche une voiture de location pour cinq jours à Londres.,reservation,car_rental,fr
+Pouvez-vous me proposer un véhicule disponible à Istanbul ?,reservation,car_rental,fr
+J'aimerais récupérer une voiture à l'aéroport de Tunis.,reservation,car_rental,fr
+Je souhaite réserver une voiture pour mon séjour à Barcelone.,reservation,car_rental,fr
+Avez-vous des voitures à louer à Dubaï ?,reservation,car_rental,fr
+Je voudrais louer une voiture à Le Caire.,reservation,car_rental,fr
+Est-il possible de réserver un véhicule à Paris ?,reservation,car_rental,fr
+Je cherche une voiture de location pour cinq jours à Rome.,reservation,car_rental,fr
+Pouvez-vous me proposer un véhicule disponible à Londres ?,reservation,car_rental,fr
+J'aimerais récupérer une voiture à l'aéroport de Istanbul.,reservation,car_rental,fr
+Quels documents faut-il fournir pour effectuer une réservation ?,reservation,booking_info,fr
+Comment puis-je confirmer ma réservation ?,reservation,booking_info,fr
+Quelles informations sont nécessaires pour réserver ?,reservation,booking_info,fr
+Est-ce qu'un acompte est demandé lors de la réservation ?,reservation,booking_info,fr
+Puis-je connaître les conditions de paiement avant de réserver ?,reservation,booking_info,fr
+Comment savoir si ma réservation est bien confirmée ?,reservation,booking_info,fr
+Quelles sont les étapes pour finaliser une réservation ?,reservation,booking_info,fr
+I would like to book a flight to Paris.,reservation,flight,en
+Can you help me find a ticket to Rome?,reservation,flight,en
+I am looking for a flight from Tunis to London.,reservation,flight,en
+Is it possible to reserve a seat on a flight to Istanbul?,reservation,flight,en
+I need a plane ticket to Tunis for tomorrow.,reservation,flight,en
+What flights are available to Barcelona this week?,reservation,flight,en
+Could you help me purchase a flight ticket to Dubai?,reservation,flight,en
+I would like to book a flight to Cairo.,reservation,flight,en
+Can you help me find a ticket to Paris?,reservation,flight,en
+I am looking for a flight from Tunis to Rome.,reservation,flight,en
+Is it possible to reserve a seat on a flight to London?,reservation,flight,en
+I need a plane ticket to Istanbul for tomorrow.,reservation,flight,en
+What flights are available to Tunis this week?,reservation,flight,en
+I would like to book a hotel room in Paris.,reservation,hotel,en
+Can you suggest a hotel with available rooms in Rome?,reservation,hotel,en
+I need a room for two people in London.,reservation,hotel,en
+Is it possible to reserve a room for three nights in Istanbul?,reservation,hotel,en
+I am looking for accommodation in Tunis.,reservation,hotel,en
+Do you have any hotels available in Barcelona?,reservation,hotel,en
+I want to book a room with breakfast in Dubai.,reservation,hotel,en
+I would like to book a hotel room in Cairo.,reservation,hotel,en
+Can you suggest a hotel with available rooms in Paris?,reservation,hotel,en
+I need a room for two people in Rome.,reservation,hotel,en
+Is it possible to reserve a room for three nights in London?,reservation,hotel,en
+I am looking for accommodation in Istanbul.,reservation,hotel,en
+Do you have any hotels available in Tunis?,reservation,hotel,en
+I would like to arrange a trip to Tunisia.,reservation,organized_trip,en
+Can you suggest an organized tour in Italy?,reservation,organized_trip,en
+I am looking for a travel package to Morocco.,reservation,organized_trip,en
+Is it possible to book a family holiday in Turkey?,reservation,organized_trip,en
+I want to spend a week in Japan.,reservation,organized_trip,en
+Could you help me plan a guided trip around Spain?,reservation,organized_trip,en
+What tour packages do you offer for Greece?,reservation,organized_trip,en
+I would like to arrange a trip to Egypt.,reservation,organized_trip,en
+Can you suggest an organized tour in Tunisia?,reservation,organized_trip,en
+I am looking for a travel package to Italy.,reservation,organized_trip,en
+Is it possible to book a family holiday in Morocco?,reservation,organized_trip,en
+I want to spend a week in Turkey.,reservation,organized_trip,en
+Could you help me plan a guided trip around Japan?,reservation,organized_trip,en
+I would like to rent a car in Paris.,reservation,car_rental,en
+Can I book a rental car in Rome?,reservation,car_rental,en
+I need a car for five days in London.,reservation,car_rental,en
+What vehicles are available for rent in Istanbul?,reservation,car_rental,en
+I would like to pick up a rental car at Tunis airport.,reservation,car_rental,en
+Can you help me reserve a car for my stay in Barcelona?,reservation,car_rental,en
+Are there any cars available to rent in Dubai?,reservation,car_rental,en
+I would like to rent a car in Cairo.,reservation,car_rental,en
+Can I book a rental car in Paris?,reservation,car_rental,en
+I need a car for five days in Rome.,reservation,car_rental,en
+What vehicles are available for rent in London?,reservation,car_rental,en
+I would like to pick up a rental car at Istanbul airport.,reservation,car_rental,en
+What documents do I need to make a booking?,reservation,booking_info,en
+How can I confirm my reservation?,reservation,booking_info,en
+What information is required to book?,reservation,booking_info,en
+Do I have to pay a deposit when making a reservation?,reservation,booking_info,en
+Could you explain the payment conditions before I book?,reservation,booking_info,en
+How can I check whether my booking is confirmed?,reservation,booking_info,en
+What are the steps to complete a reservation?,reservation,booking_info,en
+أريد حجز تذكرة طيران إلى باريس.,reservation,flight,ar
+هل يمكنني حجز رحلة إلى روما؟,reservation,flight,ar
+أبحث عن رحلة من تونس إلى لندن.,reservation,flight,ar
+هل تساعدونني في شراء تذكرة إلى إسطنبول؟,reservation,flight,ar
+أحتاج إلى تذكرة سفر إلى تونس غداً.,reservation,flight,ar
+ما الرحلات المتاحة إلى برشلونة هذا الأسبوع؟,reservation,flight,ar
+أرغب في حجز مقعد على متن رحلة إلى دبي.,reservation,flight,ar
+أريد حجز تذكرة طيران إلى القاهرة.,reservation,flight,ar
+هل يمكنني حجز رحلة إلى باريس؟,reservation,flight,ar
+أبحث عن رحلة من تونس إلى روما.,reservation,flight,ar
+هل تساعدونني في شراء تذكرة إلى لندن؟,reservation,flight,ar
+أحتاج إلى تذكرة سفر إلى إسطنبول غداً.,reservation,flight,ar
+ما الرحلات المتاحة إلى تونس هذا الأسبوع؟,reservation,flight,ar
+أريد حجز غرفة في فندق في باريس.,reservation,hotel,ar
+هل يمكنكم اقتراح فندق متاح في روما؟,reservation,hotel,ar
+أبحث عن غرفة لشخصين في لندن.,reservation,hotel,ar
+هل يمكن حجز غرفة لمدة ثلاث ليال في إسطنبول؟,reservation,hotel,ar
+أحتاج إلى مكان للإقامة في تونس.,reservation,hotel,ar
+ما الفنادق التي تتوفر فيها غرف في برشلونة؟,reservation,hotel,ar
+أرغب في حجز غرفة مع وجبة الإفطار في دبي.,reservation,hotel,ar
+أريد حجز غرفة في فندق في القاهرة.,reservation,hotel,ar
+هل يمكنكم اقتراح فندق متاح في باريس؟,reservation,hotel,ar
+أبحث عن غرفة لشخصين في روما.,reservation,hotel,ar
+هل يمكن حجز غرفة لمدة ثلاث ليال في لندن؟,reservation,hotel,ar
+أحتاج إلى مكان للإقامة في إسطنبول.,reservation,hotel,ar
+ما الفنادق التي تتوفر فيها غرف في تونس؟,reservation,hotel,ar
+أريد تنظيم رحلة إلى تونس.,reservation,organized_trip,ar
+هل يمكنكم اقتراح برنامج سياحي في إيطاليا؟,reservation,organized_trip,ar
+أبحث عن عرض سفر منظم إلى المغرب.,reservation,organized_trip,ar
+أرغب في حجز عطلة عائلية في تركيا.,reservation,organized_trip,ar
+أريد قضاء أسبوع في اليابان.,reservation,organized_trip,ar
+هل تساعدونني في تنظيم جولة سياحية في إسبانيا؟,reservation,organized_trip,ar
+ما عروض الرحلات المتوفرة إلى اليونان؟,reservation,organized_trip,ar
+أريد تنظيم رحلة إلى مصر.,reservation,organized_trip,ar
+هل يمكنكم اقتراح برنامج سياحي في تونس؟,reservation,organized_trip,ar
+أبحث عن عرض سفر منظم إلى إيطاليا.,reservation,organized_trip,ar
+أرغب في حجز عطلة عائلية في المغرب.,reservation,organized_trip,ar
+أريد قضاء أسبوع في تركيا.,reservation,organized_trip,ar
+أريد استئجار سيارة في باريس.,reservation,car_rental,ar
+هل يمكن حجز سيارة للإيجار في روما؟,reservation,car_rental,ar
+أحتاج إلى سيارة لمدة خمسة أيام في لندن.,reservation,car_rental,ar
+ما السيارات المتاحة للكراء في إسطنبول؟,reservation,car_rental,ar
+أرغب في استلام السيارة من مطار تونس.,reservation,car_rental,ar
+هل تساعدونني في حجز سيارة طوال إقامتي في برشلونة؟,reservation,car_rental,ar
+هل تتوفر سيارات للإيجار في دبي؟,reservation,car_rental,ar
+أريد استئجار سيارة في القاهرة.,reservation,car_rental,ar
+هل يمكن حجز سيارة للإيجار في باريس؟,reservation,car_rental,ar
+أحتاج إلى سيارة لمدة خمسة أيام في روما.,reservation,car_rental,ar
+ما السيارات المتاحة للكراء في لندن؟,reservation,car_rental,ar
+أرغب في استلام السيارة من مطار إسطنبول.,reservation,car_rental,ar
+ما الوثائق المطلوبة لإجراء الحجز؟,reservation,booking_info,ar
+كيف يمكنني تأكيد الحجز؟,reservation,booking_info,ar
+ما المعلومات التي يجب تقديمها لإتمام الحجز؟,reservation,booking_info,ar
+هل يجب دفع تسبيق عند الحجز؟,reservation,booking_info,ar
+هل يمكن معرفة شروط الدفع قبل إجراء الحجز؟,reservation,booking_info,ar
+كيف أتأكد من أن حجزي قد تم تأكيده؟,reservation,booking_info,ar
+ما الخطوات اللازمة لإتمام عملية الحجز؟,reservation,booking_info,ar
+Nheb nréservi billet d'avion l Paris.,reservation,flight,arabizi
+Nheb na3mel réservation vol l Roma.,reservation,flight,arabizi
+Fama vol men Tunis l London?,reservation,flight,arabizi
+Tnajem t3aweni ne7jez ticket l Istanbul?,reservation,flight,arabizi
+Nlawwej 3la vol l Tunis ghodwa.,reservation,flight,arabizi
+Chnowa les vols disponibles l Barcelona semaine hedhi?,reservation,flight,arabizi
+Nheb nechri billet tayara l Dubai.,reservation,flight,arabizi
+Nheb ne7jez billet d'avion l Cairo.,reservation,flight,arabizi
+Nheb na3mel réservation vol l Paris.,reservation,flight,arabizi
+Fama vol men Tunis l Roma?,reservation,flight,arabizi
+Tnajem t3aweni ne7jez ticket l London?,reservation,flight,arabizi
+Nlawwej 3la vol l Istanbul ghodwa.,reservation,flight,arabizi
+Chnowa les vols disponibles l Tunis semaine hedhi?,reservation,flight,arabizi
+Nheb ne7jez chambre fi hotel fi Paris.,reservation,hotel,arabizi
+Tnajem t9olli 3la hotel disponible fi Roma?,reservation,hotel,arabizi
+Nlawwej 3la chambre zouz personnes fi London.,reservation,hotel,arabizi
+Nheb na3mel réservation 3 nuits fi Istanbul.,reservation,hotel,arabizi
+Fama hébergement disponible fi Tunis?,reservation,hotel,arabizi
+Nheb chambre avec petit déjeuner fi Barcelona.,reservation,hotel,arabizi
+3andi séjour fi Dubai w nheb ne7jez hotel.,reservation,hotel,arabizi
+Nheb nréservi chambre fi hotel fi Cairo.,reservation,hotel,arabizi
+Tnajem t9olli 3la hotel disponible fi Paris?,reservation,hotel,arabizi
+Nlawwej 3la chambre zouz personnes fi Roma.,reservation,hotel,arabizi
+Nheb na3mel réservation 3 nuits fi London.,reservation,hotel,arabizi
+Fama hébergement disponible fi Istanbul?,reservation,hotel,arabizi
+Nheb chambre avec petit déjeuner fi Tunis.,reservation,hotel,arabizi
+Nheb norganizi séjour fi Tounes.,reservation,organized_trip,arabizi
+Tnajem ta9tara7 3liya circuit fi Italia?,reservation,organized_trip,arabizi
+Nlawwej 3la voyage organisé l Maroc.,reservation,organized_trip,arabizi
+Nheb na3mel voyage m3a 3ayelti l Turkia.,reservation,organized_trip,arabizi
+Nheb nemchi semaine l Japon.,reservation,organized_trip,arabizi
+T3awnouni nratteb safra l Espagne?,reservation,organized_trip,arabizi
+Chnowa les offres voyage l Greece?,reservation,organized_trip,arabizi
+Nheb norganizi séjour fi Masr.,reservation,organized_trip,arabizi
+Tnajem ta9tar7 3liya circuit fi Tounes?,reservation,organized_trip,arabizi
+Nlawwej 3la voyage organisé l Italia.,reservation,organized_trip,arabizi
+Nheb na3mel voyage m3a 3ayelti l Maroc.,reservation,organized_trip,arabizi
+Nheb nemchi semaine l Turkia.,reservation,organized_trip,arabizi
+Nheb nékri karhba fi Paris.,reservation,car_rental,arabizi
+Tnajem tékrili voiture fi Roma?,reservation,car_rental,arabizi
+Nlawwej 3la karhba nékriha 5 ayyem fi London.,reservation,car_rental,arabizi
+Fama voiture disponible lel location fi Istanbul?,reservation,car_rental,arabizi
+Nheb nékri karhba men matar Tunis.,reservation,car_rental,arabizi
+Nheb nékri voiture période séjour mte3i fi Barcelona.,reservation,car_rental,arabizi
+Chnowa les voitures disponibles lel location fi Dubai?,reservation,car_rental,arabizi
+Nheb nékri karhba fi Cairo.,reservation,car_rental,arabizi
+Tnajem te7jezli voiture fi Paris?,reservation,car_rental,arabizi
+Nlawwej 3la karhba nkariha 5 iyem fi Roma.,reservation,car_rental,arabizi
+Fama voiture disponible lel location fi London?,reservation,car_rental,arabizi
+Nheb nestalem karhba men matar Istanbul.,reservation,car_rental,arabizi
+Chnowa les documents elli lezmini bech na3mel réservation?,reservation,booking_info,arabizi
+Kifeh najem n2akked réservation mte3i?,reservation,booking_info,arabizi
+Chnowa les informations elli lezma lel réservation?,reservation,booking_info,arabizi
+Lazemni n5aless acompte wa9t réservation?,reservation,booking_info,arabizi
+Nheb na3ref les conditions de paiement 9bal ma nréservi.,reservation,booking_info,arabizi
+Kifeh net2akked ely réservation c'est bon valider?,reservation,booking_info,arabizi
+Chnowa les étapes bech nkammel réservation?,reservation,booking_info,arabizi
+Je voudrais réserver un vol pour Paris s'il vous plaît,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Rome s'il vous plaît,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Londres s'il vous plaît,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Istanbul s'il vous plaît,reservation,flight,fr
+"J'aimerais partir à Tunis demain, quelles places sont disponibles s'il vous plaît",reservation,flight,fr
+Il me faut une réservation d'avion pour Barcelone s'il vous plaît,reservation,flight,fr
+Avez-vous des vols disponibles pour Dubaï cette semaine s'il vous plaît,reservation,flight,fr
+Je voudrais réserver un vol pour Le Caire s'il vous plaît,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Paris s'il vous plaît,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Rome s'il vous plaît,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Londres s'il vous plaît,reservation,flight,fr
+"J'aimerais partir à Istanbul demain, quelles places sont disponibles s'il vous plaît",reservation,flight,fr
+Il me faut une réservation d'avion pour Tunis s'il vous plaît,reservation,flight,fr
+Je voudrais réserver une chambre à Paris s'il vous plaît,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Rome s'il vous plaît,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Londres s'il vous plaît,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Istanbul s'il vous plaît,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Tunis s'il vous plaît,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Barcelone s'il vous plaît,reservation,hotel,fr
+Je souhaite réserver une chambre avec petit-déjeuner à Dubaï s'il vous plaît,reservation,hotel,fr
+Je souhaite annuler mon billet d'avion pour Paris.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Rome ?,cancellation,flight,fr
+Je ne peux plus voyager et je veux supprimer ma réservation de vol.,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Istanbul ?,cancellation,flight,fr
+J'aimerais demander l'annulation de mon vol.,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Barcelone.",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Dubaï.,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Le Caire.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Paris ?,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Londres ?,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Tunis.",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Barcelone.,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Dubaï.,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Le Caire ?,cancellation,flight,fr
+Je voudrais annuler ma réservation d'hôtel à Paris.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Rome ?,cancellation,hotel,fr
+Je ne souhaite plus séjourner dans cet hôtel.,cancellation,hotel,fr
+Pouvez-vous supprimer ma réservation de chambre ?,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Tunis.,cancellation,hotel,fr
+"Finalement, j'ai changé d'hôtel et je veux annuler le premier.",cancellation,hotel,fr
+Merci d'annuler mon hébergement à Dubaï.,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Le Caire.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Paris ?,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Istanbul.,cancellation,hotel,fr
+Merci d'annuler mon hébergement à Barcelone.,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Dubaï.,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Le Caire ?,cancellation,hotel,fr
+Je souhaite annuler mon voyage organisé en Tunisie.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Italie ?,cancellation,organized_trip,fr
+Je ne pourrai finalement pas participer au circuit.,cancellation,organized_trip,fr
+Pouvez-vous annuler mon forfait touristique ?,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Japon.,cancellation,organized_trip,fr
+J'aimerais obtenir l'annulation de mon séjour.,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Grèce.,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Égypte.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Tunisie ?,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Turquie.,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Espagne.,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Grèce.,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Égypte ?,cancellation,organized_trip,fr
+Je veux annuler ma location de voiture à Paris.,cancellation,car_rental,fr
+Comment annuler le véhicule que j'ai réservé ?,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Londres.,cancellation,car_rental,fr
+Pouvez-vous annuler ma réservation de véhicule ?,cancellation,car_rental,fr
+Je souhaite supprimer ma réservation de voiture de location.,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Barcelone.",cancellation,car_rental,fr
+Je dois annuler la location prévue pour mon séjour.,cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Le Caire.,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Rome.,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Tunis.",cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Dubaï.,cancellation,car_rental,fr
+I want to cancel my flight ticket to Paris.,cancellation,flight,en
+How can I cancel my flight to Rome?,cancellation,flight,en
+I can no longer travel and need to cancel my flight booking.,cancellation,flight,en
+Could you cancel my plane ticket to Istanbul?,cancellation,flight,en
+I would like to request a flight cancellation.,cancellation,flight,en
+I will not be flying to Barcelona after all.,cancellation,flight,en
+I need to cancel my air travel reservation.,cancellation,flight,en
+I want to cancel my flight ticket to Cairo.,cancellation,flight,en
+How can I cancel my flight to Paris?,cancellation,flight,en
+Could you cancel my plane ticket to London?,cancellation,flight,en
+I will not be flying to Tunis after all.,cancellation,flight,en
+I want to cancel my flight ticket to Dubai.,cancellation,flight,en
+How can I cancel my flight to Cairo?,cancellation,flight,en
+I want to cancel my hotel reservation in Paris.,cancellation,hotel,en
+How do I cancel the room I booked in Rome?,cancellation,hotel,en
+I no longer want to stay at this hotel.,cancellation,hotel,en
+"Can you cancel my room booking, please?",cancellation,hotel,en
+I need to cancel my hotel nights in Tunis.,cancellation,hotel,en
+I changed hotels and want to cancel the first one.,cancellation,hotel,en
+Please cancel my accommodation in Dubai.,cancellation,hotel,en
+I want to cancel my hotel reservation in Cairo.,cancellation,hotel,en
+How do I cancel the room I booked in Paris?,cancellation,hotel,en
+I need to cancel my hotel nights in Istanbul.,cancellation,hotel,en
+Please cancel my accommodation in Barcelona.,cancellation,hotel,en
+I want to cancel my hotel reservation in Dubai.,cancellation,hotel,en
+How do I cancel the room I booked in Cairo?,cancellation,hotel,en
+I would like to cancel my organized trip to Tunisia.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Italy?,cancellation,organized_trip,en
+I can no longer join the tour.,cancellation,organized_trip,en
+Could you cancel my travel package?,cancellation,organized_trip,en
+I want to call off my trip to Japan.,cancellation,organized_trip,en
+I would like to request cancellation of my stay.,cancellation,organized_trip,en
+I need to cancel my planned vacation in Greece.,cancellation,organized_trip,en
+I would like to cancel my organized trip to Egypt.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Tunisia?,cancellation,organized_trip,en
+I want to call off my trip to Turkey.,cancellation,organized_trip,en
+I need to cancel my planned vacation in Spain.,cancellation,organized_trip,en
+I would like to cancel my organized trip to Greece.,cancellation,organized_trip,en
+How can I cancel the holiday I booked in Egypt?,cancellation,organized_trip,en
+I want to cancel my car rental in Paris.,cancellation,car_rental,en
+How can I cancel the vehicle I booked?,cancellation,car_rental,en
+I no longer need a car in London.,cancellation,car_rental,en
+Could you cancel my rental car reservation?,cancellation,car_rental,en
+I would like to remove my car rental booking.,cancellation,car_rental,en
+I will not be renting a car in Barcelona after all.,cancellation,car_rental,en
+I need to cancel the car hire for my stay.,cancellation,car_rental,en
+I want to cancel my car rental in Cairo.,cancellation,car_rental,en
+I no longer need a car in Rome.,cancellation,car_rental,en
+I will not be renting a car in Tunis after all.,cancellation,car_rental,en
+I want to cancel my car rental in Dubai.,cancellation,car_rental,en
+أريد إلغاء تذكرة الطيران إلى باريس.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى روما؟,cancellation,flight,ar
+لم أعد أستطيع السفر وأريد إلغاء حجز الرحلة.,cancellation,flight,ar
+هل يمكنكم إلغاء تذكرتي إلى إسطنبول؟,cancellation,flight,ar
+أرغب في تقديم طلب لإلغاء رحلتي.,cancellation,flight,ar
+لن أسافر إلى برشلونة في النهاية.,cancellation,flight,ar
+يجب علي إلغاء حجز السفر بالطائرة.,cancellation,flight,ar
+أريد إلغاء تذكرة الطيران إلى القاهرة.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى باريس؟,cancellation,flight,ar
+هل يمكنكم إلغاء تذكرتي إلى لندن؟,cancellation,flight,ar
+لن أسافر إلى تونس في النهاية.,cancellation,flight,ar
+أريد إلغاء تذكرة الطيران إلى دبي.,cancellation,flight,ar
+كيف يمكنني إلغاء رحلتي إلى القاهرة؟,cancellation,flight,ar
+أريد إلغاء حجز الفندق في باريس.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في روما؟,cancellation,hotel,ar
+لم أعد أرغب في الإقامة في هذا الفندق.,cancellation,hotel,ar
+هل يمكنكم إلغاء حجز الغرفة؟,cancellation,hotel,ar
+أحتاج إلى إلغاء ليالي الإقامة في تونس.,cancellation,hotel,ar
+غيرت الفندق وأريد إلغاء الحجز الأول.,cancellation,hotel,ar
+يرجى إلغاء مكان إقامتي في دبي.,cancellation,hotel,ar
+أريد إلغاء حجز الفندق في القاهرة.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في باريس؟,cancellation,hotel,ar
+أحتاج إلى إلغاء ليالي الإقامة في إسطنبول.,cancellation,hotel,ar
+يرجى إلغاء مكان إقامتي في برشلونة.,cancellation,hotel,ar
+أريد إلغاء حجز الفندق في دبي.,cancellation,hotel,ar
+كيف ألغي الغرفة التي حجزتها في القاهرة؟,cancellation,hotel,ar
+أرغب في إلغاء الرحلة المنظمة إلى تونس.,cancellation,organized_trip,ar
+كيف يمكنني إلغاء الإقامة التي حجزتها في إيطاليا؟,cancellation,organized_trip,ar
+لن أتمكن من المشاركة في الجولة السياحية.,cancellation,organized_trip,ar
+هل يمكنكم إلغاء باقة السفر؟,cancellation,organized_trip,ar
+أريد التراجع عن رحلتي إلى اليابان.,cancellation,organized_trip,ar
+أرغب في طلب إلغاء إقامتي.,cancellation,organized_trip,ar
+يجب أن ألغي العطلة المخطط لها في اليونان.,cancellation,organized_trip,ar
+أرغب في إلغاء الرحلة المنظمة إلى مصر.,cancellation,organized_trip,ar
+كيف يمكنني إلغاء الإقامة التي حجزتها في تونس؟,cancellation,organized_trip,ar
+أريد التراجع عن رحلتي إلى تركيا.,cancellation,organized_trip,ar
+يجب أن ألغي العطلة المخطط لها في إسبانيا.,cancellation,organized_trip,ar
+أرغب في إلغاء الرحلة المنظمة إلى اليونان.,cancellation,organized_trip,ar
+أريد إلغاء حجز استئجار السيارة في باريس.,cancellation,car_rental,ar
+كيف ألغي السيارة التي قمت بحجزها؟,cancellation,car_rental,ar
+لم أعد بحاجة إلى سيارة في لندن.,cancellation,car_rental,ar
+هل يمكنكم إلغاء حجز سيارة الإيجار؟,cancellation,car_rental,ar
+أرغب في إلغاء حجز السيارة.,cancellation,car_rental,ar
+لن أستأجر سيارة في برشلونة في النهاية.,cancellation,car_rental,ar
+يجب أن ألغي استئجار السيارة خلال إقامتي.,cancellation,car_rental,ar
+أريد إلغاء حجز استئجار السيارة في القاهرة.,cancellation,car_rental,ar
+لم أعد بحاجة إلى سيارة في روما.,cancellation,car_rental,ar
+لن أستأجر سيارة في تونس في النهاية.,cancellation,car_rental,ar
+أريد إلغاء حجز استئجار السيارة في دبي.,cancellation,car_rental,ar
+Nheb nelghi billet tayara l Paris.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Roma?,cancellation,flight,arabizi
+Ma3adech najem nséfér w n7eb n'annuli el vol.,cancellation,flight,arabizi
+Tnajemou tel8iw billet mte3i l Istanbul?,cancellation,flight,arabizi
+Nheb na3mel annulation lel vol.,cancellation,flight,arabizi
+Finalement manich bech nsefer l Barcelona.,cancellation,flight,arabizi
+Lazemni nelghi réservation avion.,cancellation,flight,arabizi
+Nheb n'annuli billet tayara l Cairo.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Paris?,cancellation,flight,arabizi
+Tnajemou t'annuliw billet mte3i l London?,cancellation,flight,arabizi
+Finalement menich bch nsefer l Tunis.,cancellation,flight,arabizi
+N7eb nelghi billet tayara l Dubai.,cancellation,flight,arabizi
+Kifeh nalghi réservation vol l Cairo?,cancellation,flight,arabizi
+Nheb nelghi réservation hotel fi Paris.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli réservitha fi Roma?,cancellation,hotel,arabizi
+Ma3adech nheb no93od fel hotel hedha.,cancellation,hotel,arabizi
+Tnajemou t'annuliw réservation chambre?,cancellation,hotel,arabizi
+Lazemni nelghi les nuits fi hotel fi Tunis.,cancellation,hotel,arabizi
+Baddelet l'hotel w n7eb nelghi el réservation loula.,cancellation,hotel,arabizi
+Nheb annulation lel hébergement fi Dubai.,cancellation,hotel,arabizi
+Nheb nelghi réservation hotel fi Cairo.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli 7jaztha fi Paris?,cancellation,hotel,arabizi
+Lazemni nelghi les nuits fi hotel fi Istanbul.,cancellation,hotel,arabizi
+Nheb annulation lel hébergement fi Barcelona.,cancellation,hotel,arabizi
+Nheb nelghi réservation hotel fi Dubai.,cancellation,hotel,arabizi
+Kifeh nalghi chambre elli réservitha fi Cairo?,cancellation,hotel,arabizi
+Nheb nelghi voyage organisé l Tounes.,cancellation,organized_trip,arabizi
+Kifeh nél8i séjour elli réservitou fi Italia?,cancellation,organized_trip,arabizi
+Ma3adech najem nemchi lel circuit.,cancellation,organized_trip,arabizi
+Tnajemou tel8iw forfait voyage mte3i?,cancellation,organized_trip,arabizi
+Nheb netraja3 3al safra l Japon.,cancellation,organized_trip,arabizi
+Nheb na3mel annulation lel séjour.,cancellation,organized_trip,arabizi
+Lazemni nelghi vacances elli 5atatalhom fi Greece.,cancellation,organized_trip,arabizi
+Nheb nelghi voyage organisé l Maser.,cancellation,organized_trip,arabizi
+Kifeh nalghi séjour elli réservitou fi Tounes?,cancellation,organized_trip,arabizi
+Nheb netraja3 3al voyage l Turkia.,cancellation,organized_trip,arabizi
+Lazemni nelghi vacances elli programmithom fi Espagne.,cancellation,organized_trip,arabizi
+Nheb nelghi voyage organisé l Greece.,cancellation,organized_trip,arabizi
+Nheb nelghi location karhba fi Paris.,cancellation,car_rental,arabizi
+Kifeh nalghi voiture elli réservitha?,cancellation,car_rental,arabizi
+Me3adech 7achti b karhba fi London.,cancellation,car_rental,arabizi
+Tnajemou télghiw réservation voiture?,cancellation,car_rental,arabizi
+Nheb nfasa5 el réservation mta3 location.,cancellation,car_rental,arabizi
+Finalement menich bech nekri karhba fi Barcelona.,cancellation,car_rental,arabizi
+Lazemni nelghi location mta3 séjour.,cancellation,car_rental,arabizi
+N7eb nelghi location karhba fi Cairo.,cancellation,car_rental,arabizi
+Ma3adech ne7tej karhba fi Roma.,cancellation,car_rental,arabizi
+Finalement manich bech nékri karhba fi Tunis.,cancellation,car_rental,arabizi
+Nheb nelghi location karhba fi Dubai.,cancellation,car_rental,arabizi
+Je souhaite annuler mon billet d'avion pour Paris s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Rome s'il vous plaît,cancellation,flight,fr
+Je ne peux plus voyager et je veux supprimer ma réservation de vol s'il vous plaît,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Istanbul s'il vous plaît,cancellation,flight,fr
+J'aimerais demander l'annulation de mon vol s'il vous plaît,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Barcelone s'il vous plaît",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Dubaï s'il vous plaît,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Le Caire s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Paris s'il vous plaît,cancellation,flight,fr
+Pouvez-vous annuler mon billet pour Londres s'il vous plaît,cancellation,flight,fr
+"Finalement, je ne prendrai pas l'avion pour Tunis s'il vous plaît",cancellation,flight,fr
+Je dois annuler mon trajet aérien vers Barcelone s'il vous plaît,cancellation,flight,fr
+Je souhaite annuler mon billet d'avion pour Dubaï s'il vous plaît,cancellation,flight,fr
+Comment puis-je annuler mon vol vers Le Caire s'il vous plaît,cancellation,flight,fr
+Je voudrais annuler ma réservation d'hôtel à Paris s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Rome s'il vous plaît,cancellation,hotel,fr
+Je ne souhaite plus séjourner dans cet hôtel s'il vous plaît,cancellation,hotel,fr
+Pouvez-vous supprimer ma réservation de chambre s'il vous plaît,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Tunis s'il vous plaît,cancellation,hotel,fr
+"Finalement, j'ai changé d'hôtel et je veux annuler le premier s'il vous plaît",cancellation,hotel,fr
+Merci d'annuler mon hébergement à Dubaï s'il vous plaît,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Le Caire s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Paris s'il vous plaît,cancellation,hotel,fr
+Je dois annuler mes nuits d'hôtel à Istanbul s'il vous plaît,cancellation,hotel,fr
+Merci d'annuler mon hébergement à Barcelone s'il vous plaît,cancellation,hotel,fr
+Je voudrais annuler ma réservation d'hôtel à Dubaï s'il vous plaît,cancellation,hotel,fr
+Comment annuler la chambre que j'ai réservée à Le Caire s'il vous plaît,cancellation,hotel,fr
+Je souhaite annuler mon voyage organisé en Tunisie s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Italie s'il vous plaît,cancellation,organized_trip,fr
+Je ne pourrai finalement pas participer au circuit s'il vous plaît,cancellation,organized_trip,fr
+Pouvez-vous annuler mon forfait touristique s'il vous plaît,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Japon s'il vous plaît,cancellation,organized_trip,fr
+J'aimerais obtenir l'annulation de mon séjour s'il vous plaît,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Grèce s'il vous plaît,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Égypte s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Tunisie s'il vous plaît,cancellation,organized_trip,fr
+Je veux renoncer à mon voyage en Turquie s'il vous plaît,cancellation,organized_trip,fr
+Je dois annuler les vacances prévues en Espagne s'il vous plaît,cancellation,organized_trip,fr
+Je souhaite annuler mon voyage organisé en Grèce s'il vous plaît,cancellation,organized_trip,fr
+Comment annuler le séjour que j'ai réservé en Égypte s'il vous plaît,cancellation,organized_trip,fr
+Je veux annuler ma location de voiture à Paris s'il vous plaît,cancellation,car_rental,fr
+Comment annuler le véhicule que j'ai réservé s'il vous plaît,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Londres s'il vous plaît,cancellation,car_rental,fr
+Pouvez-vous annuler ma réservation de véhicule s'il vous plaît,cancellation,car_rental,fr
+Je souhaite supprimer ma réservation de voiture de location s'il vous plaît,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Barcelone s'il vous plaît",cancellation,car_rental,fr
+Je dois annuler la location prévue pour mon séjour s'il vous plaît,cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Le Caire s'il vous plaît,cancellation,car_rental,fr
+Je n'ai plus besoin de la voiture à Rome s'il vous plaît,cancellation,car_rental,fr
+"Finalement, je ne louerai pas de voiture à Tunis s'il vous plaît",cancellation,car_rental,fr
+Je veux annuler ma location de voiture à Dubaï s'il vous plaît,cancellation,car_rental,fr
+Quels sont les plats traditionnels de Tunisie ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Italie.,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Maroc ?,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Turquie ?,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Japon ?,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Espagne.,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Grèce ?,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Égypte ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Tunisie.,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Italie ?,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Maroc ?,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Turquie ?,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Japon.,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Espagne ?,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Grèce ?,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Égypte.,gastronomy,traditional_food,fr
+Quelles sont les spécialités locales de Tunisie ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Italie ?,gastronomy,local_specialties,fr
+Quelles spécialités trouve-t-on dans la région de Londres ?,gastronomy,local_specialties,fr
+Je cherche les plats propres à Turquie.,gastronomy,local_specialties,fr
+Que peut-on manger de particulier à Tunis ?,gastronomy,local_specialties,fr
+Quelles recettes sont célèbres dans cette région ?,gastronomy,local_specialties,fr
+Quels sont les produits culinaires emblématiques de Grèce ?,gastronomy,local_specialties,fr
+Quelles sont les spécialités locales de Égypte ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Tunisie ?,gastronomy,local_specialties,fr
+Quelles spécialités trouve-t-on dans la région de Rome ?,gastronomy,local_specialties,fr
+Je cherche les plats propres à Maroc.,gastronomy,local_specialties,fr
+Que peut-on manger de particulier à Istanbul ?,gastronomy,local_specialties,fr
+Quels sont les produits culinaires emblématiques de Espagne ?,gastronomy,local_specialties,fr
+Quelles sont les spécialités locales de Grèce ?,gastronomy,local_specialties,fr
+Quel produit ou plat est typique de Égypte ?,gastronomy,local_specialties,fr
+Que me conseillez-vous de manger en Tunisie ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Rome ?,gastronomy,food_recommendations,fr
+Je cherche un bon plat à goûter à Londres.,gastronomy,food_recommendations,fr
+Pouvez-vous me recommander quelque chose de typique ?,gastronomy,food_recommendations,fr
+Qu'est-ce que vous me suggérez de commander à Tunis ?,gastronomy,food_recommendations,fr
+"Je ne connais pas la cuisine locale, que me conseillez-vous ?",gastronomy,food_recommendations,fr
+Quels aliments valent la peine d'être goûtés en Grèce ?,gastronomy,food_recommendations,fr
+Que me conseillez-vous de manger en Égypte ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Paris ?,gastronomy,food_recommendations,fr
+Je cherche un bon plat à goûter à Rome.,gastronomy,food_recommendations,fr
+Qu'est-ce que vous me suggérez de commander à Istanbul ?,gastronomy,food_recommendations,fr
+Quels aliments valent la peine d'être goûtés en Espagne ?,gastronomy,food_recommendations,fr
+Que me conseillez-vous de manger en Grèce ?,gastronomy,food_recommendations,fr
+Quels plats devrais-je essayer pendant mon séjour à Le Caire ?,gastronomy,food_recommendations,fr
+Quelles sont les habitudes culinaires en Tunisie ?,gastronomy,food_culture,fr
+À quelle heure les habitants prennent-ils généralement leurs repas en Italie ?,gastronomy,food_culture,fr
+Comment se déroule un repas traditionnel en Maroc ?,gastronomy,food_culture,fr
+Quelles traditions sont liées à la nourriture en Turquie ?,gastronomy,food_culture,fr
+Quels plats sont servis pendant les fêtes en Japon ?,gastronomy,food_culture,fr
+Pouvez-vous expliquer la culture gastronomique de Espagne ?,gastronomy,food_culture,fr
+Quelle place occupe le repas familial en Grèce ?,gastronomy,food_culture,fr
+Quelles sont les habitudes culinaires en Égypte ?,gastronomy,food_culture,fr
+À quelle heure les habitants prennent-ils généralement leurs repas en Tunisie ?,gastronomy,food_culture,fr
+Comment se déroule un repas traditionnel en Italie ?,gastronomy,food_culture,fr
+Quelles traditions sont liées à la nourriture en Maroc ?,gastronomy,food_culture,fr
+Quels plats sont servis pendant les fêtes en Turquie ?,gastronomy,food_culture,fr
+Pouvez-vous expliquer la culture gastronomique de Japon ?,gastronomy,food_culture,fr
+Quelle place occupe le repas familial en Espagne ?,gastronomy,food_culture,fr
+Quelles sont les habitudes culinaires en Grèce ?,gastronomy,food_culture,fr
+What are the traditional dishes of Tunisia?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Italy.,gastronomy,traditional_food,en
+Which dish best represents the food of Morocco?,gastronomy,traditional_food,en
+What do people traditionally eat in Turkey?,gastronomy,traditional_food,en
+Can you name some typical recipes from Japan?,gastronomy,traditional_food,en
+Tell me about the classic dishes of Spain.,gastronomy,traditional_food,en
+Which foods should I try to experience Greece's cuisine?,gastronomy,traditional_food,en
+What are the traditional dishes of Egypt?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Tunisia.,gastronomy,traditional_food,en
+Which dish best represents the food of Italy?,gastronomy,traditional_food,en
+What do people traditionally eat in Morocco?,gastronomy,traditional_food,en
+Can you name some typical recipes from Turkey?,gastronomy,traditional_food,en
+Tell me about the classic dishes of Japan.,gastronomy,traditional_food,en
+Which foods should I try to experience Spain's cuisine?,gastronomy,traditional_food,en
+What are the traditional dishes of Greece?,gastronomy,traditional_food,en
+I would like to discover the traditional cuisine of Egypt.,gastronomy,traditional_food,en
+What are the local specialties of Tunisia?,gastronomy,local_specialties,en
+Which food or product is typical of Italy?,gastronomy,local_specialties,en
+What specialties can I find in London?,gastronomy,local_specialties,en
+I am looking for dishes that are unique to Turkey.,gastronomy,local_specialties,en
+What special food should I try in Tunis?,gastronomy,local_specialties,en
+Which recipes are famous in this region?,gastronomy,local_specialties,en
+What are the signature food products of Greece?,gastronomy,local_specialties,en
+What are the local specialties of Egypt?,gastronomy,local_specialties,en
+Which food or product is typical of Tunisia?,gastronomy,local_specialties,en
+What specialties can I find in Rome?,gastronomy,local_specialties,en
+I am looking for dishes that are unique to Morocco.,gastronomy,local_specialties,en
+What special food should I try in Istanbul?,gastronomy,local_specialties,en
+What are the signature food products of Spain?,gastronomy,local_specialties,en
+What are the local specialties of Greece?,gastronomy,local_specialties,en
+Which food or product is typical of Egypt?,gastronomy,local_specialties,en
+What food would you recommend in Tunisia?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Rome?,gastronomy,food_recommendations,en
+I am looking for a good local dish to try in London.,gastronomy,food_recommendations,en
+Can you recommend something traditional?,gastronomy,food_recommendations,en
+What should I order when I visit Tunis?,gastronomy,food_recommendations,en
+I am not familiar with the local cuisine; what do you suggest?,gastronomy,food_recommendations,en
+What foods are worth tasting in Greece?,gastronomy,food_recommendations,en
+What food would you recommend in Egypt?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Paris?,gastronomy,food_recommendations,en
+I am looking for a good local dish to try in Rome.,gastronomy,food_recommendations,en
+What should I order when I visit Istanbul?,gastronomy,food_recommendations,en
+What foods are worth tasting in Spain?,gastronomy,food_recommendations,en
+What food would you recommend in Greece?,gastronomy,food_recommendations,en
+Which dishes should I try during my stay in Cairo?,gastronomy,food_recommendations,en
+What are the eating habits in Tunisia?,gastronomy,food_culture,en
+What time do people usually have meals in Italy?,gastronomy,food_culture,en
+What is a traditional meal like in Morocco?,gastronomy,food_culture,en
+Which food traditions are important in Turkey?,gastronomy,food_culture,en
+What dishes are served during celebrations in Japan?,gastronomy,food_culture,en
+Can you explain the food culture of Spain?,gastronomy,food_culture,en
+How important are family meals in Greece?,gastronomy,food_culture,en
+What are the eating habits in Egypt?,gastronomy,food_culture,en
+What time do people usually have meals in Tunisia?,gastronomy,food_culture,en
+What is a traditional meal like in Italy?,gastronomy,food_culture,en
+Which food traditions are important in Morocco?,gastronomy,food_culture,en
+What dishes are served during celebrations in Turkey?,gastronomy,food_culture,en
+Can you explain the food culture of Japan?,gastronomy,food_culture,en
+How important are family meals in Spain?,gastronomy,food_culture,en
+What are the eating habits in Greece?,gastronomy,food_culture,en
+ما هي الأطباق التقليدية في تونس؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في إيطاليا.,gastronomy,traditional_food,ar
+ما الطبق الذي يمثل مطبخ المغرب؟,gastronomy,traditional_food,ar
+ماذا يأكل الناس عادة في تركيا؟,gastronomy,traditional_food,ar
+هل يمكنك ذكر بعض الوصفات التقليدية في اليابان؟,gastronomy,traditional_food,ar
+حدثني عن أشهر الأكلات القديمة في إسبانيا.,gastronomy,traditional_food,ar
+ما الأطباق التي يجب تذوقها للتعرف على اليونان؟,gastronomy,traditional_food,ar
+ما هي الأطباق التقليدية في مصر؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في تونس.,gastronomy,traditional_food,ar
+ما الطبق الذي يمثل مطبخ إيطاليا؟,gastronomy,traditional_food,ar
+ماذا يأكل الناس عادة في المغرب؟,gastronomy,traditional_food,ar
+هل يمكنك ذكر بعض الوصفات التقليدية في تركيا؟,gastronomy,traditional_food,ar
+حدثني عن أشهر الأكلات القديمة في اليابان.,gastronomy,traditional_food,ar
+ما الأطباق التي يجب تذوقها للتعرف على إسبانيا؟,gastronomy,traditional_food,ar
+ما هي الأطباق التقليدية في اليونان؟,gastronomy,traditional_food,ar
+أريد اكتشاف المطبخ التقليدي في مصر.,gastronomy,traditional_food,ar
+ما هي أشهر التخصصات المحلية في تونس؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به إيطاليا؟,gastronomy,local_specialties,ar
+ما الأكلات المميزة التي يمكن إيجادها في لندن؟,gastronomy,local_specialties,ar
+أبحث عن أطباق خاصة بـ تركيا.,gastronomy,local_specialties,ar
+ماذا يمكن أن أتذوق من أكلات مميزة في تونس؟,gastronomy,local_specialties,ar
+ما الوصفات المشهورة في هذه المنطقة؟,gastronomy,local_specialties,ar
+ما المنتجات الغذائية المعروفة في اليونان؟,gastronomy,local_specialties,ar
+ما هي أشهر التخصصات المحلية في مصر؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به تونس؟,gastronomy,local_specialties,ar
+ما الأكلات المميزة التي يمكن إيجادها في روما؟,gastronomy,local_specialties,ar
+أبحث عن أطباق خاصة بـ المغرب.,gastronomy,local_specialties,ar
+ماذا يمكن أن أتذوق من أكلات مميزة في إسطنبول؟,gastronomy,local_specialties,ar
+ما المنتجات الغذائية المعروفة في إسبانيا؟,gastronomy,local_specialties,ar
+ما هي أشهر التخصصات المحلية في اليونان؟,gastronomy,local_specialties,ar
+ما الطعام أو المنتج الذي تشتهر به مصر؟,gastronomy,local_specialties,ar
+بماذا تنصحني أن آكل في تونس؟,gastronomy,food_recommendations,ar
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في روما؟,gastronomy,food_recommendations,ar
+أبحث عن طبق محلي لذيذ في لندن.,gastronomy,food_recommendations,ar
+هل يمكنك اقتراح أكلة تقليدية؟,gastronomy,food_recommendations,ar
+ماذا تقترح أن أطلب في تونس؟,gastronomy,food_recommendations,ar
+لا أعرف المطبخ المحلي، ماذا تنصحني؟,gastronomy,food_recommendations,ar
+ما الأطعمة التي تستحق التجربة في اليونان؟,gastronomy,food_recommendations,ar
+بماذا تنصحني أن آكل في مصر؟,gastronomy,food_recommendations,ar
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في باريس؟,gastronomy,food_recommendations,ar
+أبحث عن طبق محلي لذيذ في روما.,gastronomy,food_recommendations,ar
+ماذا تقترح أن أطلب في إسطنبول؟,gastronomy,food_recommendations,ar
+ما الأطعمة التي تستحق التجربة في إسبانيا؟,gastronomy,food_recommendations,ar
+بماذا تنصحني أن آكل في اليونان؟,gastronomy,food_recommendations,ar
+ما هي العادات الغذائية في تونس؟,gastronomy,food_culture,ar
+في أي وقت يتناول السكان وجباتهم عادة في إيطاليا؟,gastronomy,food_culture,ar
+كيف تكون الوجبة التقليدية في المغرب؟,gastronomy,food_culture,ar
+ما التقاليد المرتبطة بالطعام في تركيا؟,gastronomy,food_culture,ar
+ما الأطباق التي تقدم في الأعياد في اليابان؟,gastronomy,food_culture,ar
+هل يمكنك شرح ثقافة الطعام في إسبانيا؟,gastronomy,food_culture,ar
+ما أهمية الوجبات العائلية في اليونان؟,gastronomy,food_culture,ar
+ما هي العادات الغذائية في مصر؟,gastronomy,food_culture,ar
+في أي وقت يتناول السكان وجباتهم عادة في تونس؟,gastronomy,food_culture,ar
+كيف تكون الوجبة التقليدية في إيطاليا؟,gastronomy,food_culture,ar
+ما التقاليد المرتبطة بالطعام في المغرب؟,gastronomy,food_culture,ar
+ما الأطباق التي تقدم في الأعياد في تركيا؟,gastronomy,food_culture,ar
+هل يمكنك شرح ثقافة الطعام في اليابان؟,gastronomy,food_culture,ar
+ما أهمية الوجبات العائلية في إسبانيا؟,gastronomy,food_culture,ar
+ما هي العادات الغذائية في اليونان؟,gastronomy,food_culture,ar
+Chnowa el mekla etta9lidiya fi Tounes?,gastronomy,traditional_food,arabizi
+Nheb nektachef el cuisine traditionnelle mta3 Italia.,gastronomy,traditional_food,arabizi
+Chnowa el plat ely ymathel el Maroc?,gastronomy,traditional_food,arabizi
+Chnowa yeklou fel 3ada fi Turkia?,gastronomy,traditional_food,arabizi
+A3tini asami meklet traditionnelles fi Japon.,gastronomy,traditional_food,arabizi
+Nheb na3ref el makla el 9dima mta3 Espagne.,gastronomy,traditional_food,arabizi
+Chnowa lezemni nthou9 bech nektachef cuisine Greece?,gastronomy,traditional_food,arabizi
+Chnowa el mekla etta9lidiya fi Maser?,gastronomy,traditional_food,arabizi
+Nheb néktachef el cuisine traditionnelle mta3 Tounes.,gastronomy,traditional_food,arabizi
+Chnowa el plat ely ymathel Italia?,gastronomy,traditional_food,arabizi
+Chnowa yeklou fel 3ada fi Maroc?,gastronomy,traditional_food,arabizi
+A3tini asemi meklet traditionnelles fi Turkia.,gastronomy,traditional_food,arabizi
+N7eb na3ref el mekla el 9dima mta3 Japon.,gastronomy,traditional_food,arabizi
+Chnowa lezim nthou9 bech nektachef el cuisine Espagne?,gastronomy,traditional_food,arabizi
+Chnowa el mekla etta9lideya fi Greece?,gastronomy,traditional_food,arabizi
+Nheb néktachef el cuisine traditionnelle mta3 Masr.,gastronomy,traditional_food,arabizi
+Chnowa achher spécialités locales fi Tounes?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Italia fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa najem nal9a méklet spéciales fi Maroc?,gastronomy,local_specialties,arabizi
+Nlawwej 3la plats mawjoudin ken fi Turkia.,gastronomy,local_specialties,arabizi
+Chnowa fama mekla spéciale fi Tokyo?,gastronomy,local_specialties,arabizi
+Chnouma les recettes eli ma3roufin fi région hedhi?,gastronomy,local_specialties,arabizi
+Chnowa les produits culinaires elli mayzou Greece?,gastronomy,local_specialties,arabizi
+Chnowa achher spécialités locales fi Masr?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Tounes fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa najem nal9a mekla spéciales fi Roma?,gastronomy,local_specialties,arabizi
+Nlawwej 3la plats mawjoudin ken fel Maroc.,gastronomy,local_specialties,arabizi
+Chnowa fama mekla spéciale fi Istanbul?,gastronomy,local_specialties,arabizi
+Chnowa les produits culinaires elli mayzou Espagne?,gastronomy,local_specialties,arabizi
+Chnowa achher spécialités locales fi Greece?,gastronomy,local_specialties,arabizi
+B chnowa ma3roufa Masr fel mekla?,gastronomy,local_specialties,arabizi
+Chnowa tansa7ni nekel fi Tounes?,gastronomy,food_recommendations,arabizi
+Chnowa les plats elli lezem njarrabhom fi Roma?,gastronomy,food_recommendations,arabizi
+Nlawwej 3ala plat local behi fi Maroc.,gastronomy,food_recommendations,arabizi
+Tnajem ta9tara7 3leya mekla traditionnelle?,gastronomy,food_recommendations,arabizi
+Chnowa tensa7ni notlob ki nemchi l Tokyo?,gastronomy,food_recommendations,arabizi
+"Ma na3refch cuisine locale, chnowa تنصحني?",gastronomy,food_recommendations,arabizi
+Chnowa el mekla elli test7a9 njarabha fi Greece?,gastronomy,food_recommendations,arabizi
+Chnowa tansa7ni nekel fi Masr?,gastronomy,food_recommendations,arabizi
+Chnowa les plats elli lezem njarabhom fi Tunis?,gastronomy,food_recommendations,arabizi
+Nlawwej 3la plat local behi fi Roma.,gastronomy,food_recommendations,arabizi
+Chnowa tensa7ni notlob ki némchi l Istanbul?,gastronomy,food_recommendations,arabizi
+Chnowa el mekla elli test7a9 njarabha fi Espagne?,gastronomy,food_recommendations,arabizi
+Chnowa tansa7ni nakel fi Greece?,gastronomy,food_recommendations,arabizi
+Chnowa les habitudes alimentaires fi Tounes?,gastronomy,food_culture,arabizi
+Wa9tech yeklou la3bed fel 3ada fi Italia?,gastronomy,food_culture,arabizi
+Kifeh tkoun el wajba etta9lidiya fi Maroc?,gastronomy,food_culture,arabizi
+Chnowa les traditions elli 3andha 3ale9a bel mekla fi Turkia?,gastronomy,food_culture,arabizi
+Chnowa y7athrou lel 3id fi Japon?,gastronomy,food_culture,arabizi
+Tnajem tfassarli culture gastronomique mta3 Espagne?,gastronomy,food_culture,arabizi
+9addeh el repas m3a la famille mohem fi Greece?,gastronomy,food_culture,arabizi
+Chnowa les habitudes alimentaires fi Masr?,gastronomy,food_culture,arabizi
+Wa9tech yeklou la3bed fel 3ada fi Tounes?,gastronomy,food_culture,arabizi
+Kifeh tkoun el wajba etta9lidiya fi Italia?,gastronomy,food_culture,arabizi
+Chnowa les traditions elli 3andha 3ala9a bel mekla fi Maroc?,gastronomy,food_culture,arabizi
+Chnowa ya7dhrou lel 3id fi Turkia?,gastronomy,food_culture,arabizi
+Tnajem tfassarli culture gastronomique mta3 Japon?,gastronomy,food_culture,arabizi
+9addeh el repas m3a la famille mouhem fi Espagne?,gastronomy,food_culture,arabizi
+Chnowa les habitudes alimentaires fi Greece?,gastronomy,food_culture,arabizi
+Quels sont les plats traditionnels de Tunisie s'il vous plaît,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Italie s'il vous plaît,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Turquie s'il vous plaît,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Japon s'il vous plaît,gastronomy,traditional_food,fr
+Je veux connaître les spécialités anciennes de Espagne s'il vous plaît,gastronomy,traditional_food,fr
+Quels plats faut-il goûter pour découvrir Grèce s'il vous plaît,gastronomy,traditional_food,fr
+Quels sont les plats traditionnels de Égypte s'il vous plaît,gastronomy,traditional_food,fr
+J'aimerais découvrir la cuisine traditionnelle de Tunisie s'il vous plaît,gastronomy,traditional_food,fr
+Quel plat représente le mieux la gastronomie de Italie s'il vous plaît,gastronomy,traditional_food,fr
+Qu'est-ce qu'on mange traditionnellement en Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Pouvez-vous citer des recettes typiques de Turquie s'il vous plaît,gastronomy,traditional_food,fr
+Quelle est la météo actuelle à Paris ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Rome ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Londres aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Istanbul actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Tunis maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Barcelone en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Dubaï ?,weather,current_weather,fr
+Quelle est la météo actuelle à Le Caire ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Paris ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Rome aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Londres actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Istanbul maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Tunis en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Barcelone ?,weather,current_weather,fr
+Quelle est la météo actuelle à Dubaï ?,weather,current_weather,fr
+Quel temps fait-il en ce moment à Le Caire ?,weather,current_weather,fr
+Pouvez-vous me donner les conditions météo à Paris aujourd'hui ?,weather,current_weather,fr
+Est-ce qu'il fait chaud à Rome actuellement ?,weather,current_weather,fr
+Je voudrais connaître la température à Londres maintenant.,weather,current_weather,fr
+Y a-t-il du vent ou de la pluie à Istanbul en ce moment ?,weather,current_weather,fr
+Comment est le temps aujourd'hui à Tunis ?,weather,current_weather,fr
+Quel temps fera-t-il à Paris demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Rome cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Londres.,weather,weather_forecast,fr
+Quel temps est prévu à Istanbul pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Tunis dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Barcelone pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Dubaï la semaine prochaine ?,weather,weather_forecast,fr
+Quel temps fera-t-il à Le Caire demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Paris cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Rome.,weather,weather_forecast,fr
+Quel temps est prévu à Londres pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Istanbul dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Tunis pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Barcelone la semaine prochaine ?,weather,weather_forecast,fr
+Quel temps fera-t-il à Dubaï demain ?,weather,weather_forecast,fr
+Est-ce qu'il va pleuvoir à Le Caire cette semaine ?,weather,weather_forecast,fr
+Je voudrais consulter les prévisions météo pour Paris.,weather,weather_forecast,fr
+Quel temps est prévu à Rome pour le week-end ?,weather,weather_forecast,fr
+Y aura-t-il du soleil à Londres dans les prochains jours ?,weather,weather_forecast,fr
+Pouvez-vous prévoir la météo à Istanbul pour demain matin ?,weather,weather_forecast,fr
+Les températures vont-elles baisser à Tunis la semaine prochaine ?,weather,weather_forecast,fr
+Quelle météo est prévue à Paris le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Rome le 3 avril ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Londres pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Istanbul le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Tunis à une date précise : 20 octobre ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Barcelone le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Dubaï le 14 février.,weather,weather_by_date,fr
+Quelle météo est prévue à Le Caire le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Paris le 12 mars ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Rome pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Londres le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Istanbul à une date précise : 7 septembre ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Tunis le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Barcelone le 5 novembre.,weather,weather_by_date,fr
+Quelle météo est prévue à Dubaï le 25 décembre ?,weather,weather_by_date,fr
+Quel temps fera-t-il à Le Caire le 30 juillet ?,weather,weather_by_date,fr
+Je veux connaître les prévisions à Paris pour le 1er janvier.,weather,weather_by_date,fr
+Est-ce qu'il pleuvra à Rome le 14 février ?,weather,weather_by_date,fr
+Pouvez-vous me donner la météo de Londres à une date précise : 18 juin ?,weather,weather_by_date,fr
+Quelles seront les conditions météo à Istanbul le 10 août ?,weather,weather_by_date,fr
+Je voudrais savoir s'il fera froid à Tunis le 20 octobre.,weather,weather_by_date,fr
+What is the current weather in Paris?,weather,current_weather,en
+What is it like outside in Rome right now?,weather,current_weather,en
+Can you give me today's weather conditions in London?,weather,current_weather,en
+Is it hot in Istanbul at the moment?,weather,current_weather,en
+I would like to know the temperature in Tunis now.,weather,current_weather,en
+Is it windy or rainy in Barcelona right now?,weather,current_weather,en
+How is the weather in Dubai today?,weather,current_weather,en
+What is the current weather in Cairo?,weather,current_weather,en
+What is it like outside in Paris right now?,weather,current_weather,en
+Can you give me today's weather conditions in Rome?,weather,current_weather,en
+Is it hot in London at the moment?,weather,current_weather,en
+I would like to know the temperature in Istanbul now.,weather,current_weather,en
+Is it windy or rainy in Tunis right now?,weather,current_weather,en
+How is the weather in Barcelona today?,weather,current_weather,en
+What is the current weather in Dubai?,weather,current_weather,en
+What is it like outside in Cairo right now?,weather,current_weather,en
+Can you give me today's weather conditions in Paris?,weather,current_weather,en
+Is it hot in Rome at the moment?,weather,current_weather,en
+I would like to know the temperature in London now.,weather,current_weather,en
+Is it windy or rainy in Istanbul right now?,weather,current_weather,en
+How is the weather in Tunis today?,weather,current_weather,en
+What will the weather be like in Paris tomorrow?,weather,weather_forecast,en
+Will it rain in Rome this week?,weather,weather_forecast,en
+I would like to check the weather forecast for London.,weather,weather_forecast,en
+What is the forecast for Istanbul this weekend?,weather,weather_forecast,en
+Will it be sunny in Tunis over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Barcelona for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Dubai next week?,weather,weather_forecast,en
+What will the weather be like in Cairo tomorrow?,weather,weather_forecast,en
+Will it rain in Paris this week?,weather,weather_forecast,en
+I would like to check the weather forecast for Rome.,weather,weather_forecast,en
+What is the forecast for London this weekend?,weather,weather_forecast,en
+Will it be sunny in Istanbul over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Tunis for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Barcelona next week?,weather,weather_forecast,en
+What will the weather be like in Dubai tomorrow?,weather,weather_forecast,en
+Will it rain in Cairo this week?,weather,weather_forecast,en
+I would like to check the weather forecast for Paris.,weather,weather_forecast,en
+What is the forecast for Rome this weekend?,weather,weather_forecast,en
+Will it be sunny in London over the next few days?,weather,weather_forecast,en
+Can you forecast the weather in Istanbul for tomorrow morning?,weather,weather_forecast,en
+Will temperatures drop in Tunis next week?,weather,weather_forecast,en
+What will the weather be in Paris on December 25?,weather,weather_by_date,en
+What is the forecast for Rome on April 3?,weather,weather_by_date,en
+I want to know the weather in London on January 1st.,weather,weather_by_date,en
+Will it rain in Istanbul on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for Tunis on October 20?,weather,weather_by_date,en
+What will the weather conditions be in Barcelona on August 10?,weather,weather_by_date,en
+Will it be cold in Dubai on February 14?,weather,weather_by_date,en
+What will the weather be in Cairo on December 25?,weather,weather_by_date,en
+What is the forecast for Paris on March 12?,weather,weather_by_date,en
+I want to know the weather in Rome on January 1st.,weather,weather_by_date,en
+Will it rain in London on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for Istanbul on September 7?,weather,weather_by_date,en
+What will the weather conditions be in Tunis on August 10?,weather,weather_by_date,en
+Will it be cold in Barcelona on November 5?,weather,weather_by_date,en
+What will the weather be in Dubai on December 25?,weather,weather_by_date,en
+What is the forecast for Cairo on July 30?,weather,weather_by_date,en
+I want to know the weather in Paris on January 1st.,weather,weather_by_date,en
+Will it rain in Rome on February 14?,weather,weather_by_date,en
+Could you give me the weather forecast for London on June 18?,weather,weather_by_date,en
+What will the weather conditions be in Istanbul on August 10?,weather,weather_by_date,en
+Will it be cold in Tunis on October 20?,weather,weather_by_date,en
+ما حالة الطقس الحالية في باريس؟,weather,current_weather,ar
+كيف هو الطقس الآن في روما؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في لندن؟,weather,current_weather,ar
+هل الجو حار في إسطنبول حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في تونس الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في برشلونة في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في دبي؟,weather,current_weather,ar
+ما حالة الطقس الحالية في القاهرة؟,weather,current_weather,ar
+كيف هو الطقس الآن في باريس؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في روما؟,weather,current_weather,ar
+هل الجو حار في لندن حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في إسطنبول الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في تونس في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في برشلونة؟,weather,current_weather,ar
+ما حالة الطقس الحالية في دبي؟,weather,current_weather,ar
+كيف هو الطقس الآن في القاهرة؟,weather,current_weather,ar
+هل يمكن أن تعطيني حالة الطقس اليوم في باريس؟,weather,current_weather,ar
+هل الجو حار في روما حالياً؟,weather,current_weather,ar
+أريد معرفة درجة الحرارة في لندن الآن.,weather,current_weather,ar
+هل توجد رياح أو أمطار في إسطنبول في الوقت الحالي؟,weather,current_weather,ar
+كيف يكون الطقس اليوم في تونس؟,weather,current_weather,ar
+كيف سيكون الطقس في باريس غداً؟,weather,weather_forecast,ar
+هل ستمطر في روما هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في لندن.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في إسطنبول خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في تونس خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في برشلونة صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في دبي الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في القاهرة غداً؟,weather,weather_forecast,ar
+هل ستمطر في باريس هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في روما.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في لندن خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في إسطنبول خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في تونس صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في برشلونة الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في دبي غداً؟,weather,weather_forecast,ar
+هل ستمطر في القاهرة هذا الأسبوع؟,weather,weather_forecast,ar
+أريد الاطلاع على توقعات الطقس في باريس.,weather,weather_forecast,ar
+ما حالة الطقس المتوقعة في روما خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
+هل ستكون الأجواء مشمسة في لندن خلال الأيام القادمة؟,weather,weather_forecast,ar
+هل يمكنك توقع الطقس في إسطنبول صباح الغد؟,weather,weather_forecast,ar
+هل ستنخفض درجات الحرارة في تونس الأسبوع القادم؟,weather,weather_forecast,ar
+كيف سيكون الطقس في باريس يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في روما بتاريخ 3 أبريل؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في لندن يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في إسطنبول يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في تونس ليوم 20 أكتوبر؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في برشلونة يوم 10 أغسطس؟,weather,weather_by_date,ar
+هل سيكون الجو بارداً في دبي بتاريخ 14 فبراير؟,weather,weather_by_date,ar
+كيف سيكون الطقس في القاهرة يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في باريس بتاريخ 12 مارس؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في روما يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في لندن يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في إسطنبول ليوم 7 سبتمبر؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في تونس يوم 10 أغسطس؟,weather,weather_by_date,ar
+هل سيكون الجو بارداً في برشلونة بتاريخ 5 نوفمبر؟,weather,weather_by_date,ar
+كيف سيكون الطقس في دبي يوم 25 ديسمبر؟,weather,weather_by_date,ar
+ما توقعات الطقس في القاهرة بتاريخ 30 يوليو؟,weather,weather_by_date,ar
+أريد معرفة حالة الطقس في باريس يوم الأول من يناير.,weather,weather_by_date,ar
+هل ستمطر في روما يوم 14 فبراير؟,weather,weather_by_date,ar
+هل يمكنك إعطائي توقعات الطقس في لندن ليوم 18 يونيو؟,weather,weather_by_date,ar
+كيف ستكون الأحوال الجوية في إسطنبول يوم 10 أغسطس؟,weather,weather_by_date,ar
+Chnowa el météo tawa fi Paris?,weather,current_weather,arabizi
+Kifeh el jaw taw fi Roma?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi London?,weather,current_weather,arabizi
+El jaw s5oun tawa fi Istanbul?,weather,current_weather,arabizi
+N7eb na3ref température tawa fi Tunis.,weather,current_weather,arabizi
+Fama ri7 wala chté fi Barcelona tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Dubai?,weather,current_weather,arabizi
+Chnowa el météo tawa fi Cairo?,weather,current_weather,arabizi
+Kifeh el jaw tawa fi Paris?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi Roma?,weather,current_weather,arabizi
+El jaw s5oun tawa fi London?,weather,current_weather,arabizi
+Nheb na3ref température tawa fi Istanbul.,weather,current_weather,arabizi
+Fama ri7 wala chté fi Tunis tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Barcelona?,weather,current_weather,arabizi
+Chnowa el météo tawa fi Dubai?,weather,current_weather,arabizi
+Kifeh el jaw taw fi Cairo?,weather,current_weather,arabizi
+Tnajem ta3tini météo mta3 lyoum fi Paris?,weather,current_weather,arabizi
+El jaw s5oun tawa fi Roma?,weather,current_weather,arabizi
+Nheb na3ref température tawa fi London.,weather,current_weather,arabizi
+Fama ri7 wala chte fi Istanbul tawa?,weather,current_weather,arabizi
+Kifeh el jaw lyoum fi Tunis?,weather,current_weather,arabizi
+Chnowa el jaw ghodwa fi Paris?,weather,weather_forecast,arabizi
+Bech tssob el chté fi Roma semaine hedhi?,weather,weather_forecast,arabizi
+N7eb nchouf prévisions météo mta3 London.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi Istanbul?,weather,weather_forecast,arabizi
+Bech tkoun fama chames fi Tunis les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Barcelona?,weather,weather_forecast,arabizi
+El température bech tahbet fi Dubai semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el jaw ghodwa fi Cairo?,weather,weather_forecast,arabizi
+Bech tsob el chte fi Paris semaine hedhi?,weather,weather_forecast,arabizi
+Nheb nchouf prévisions météo mta3 Roma.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi London?,weather,weather_forecast,arabizi
+Bech tkoun fama chams fi Istanbul les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Tunis?,weather,weather_forecast,arabizi
+El température bech ton9oss fi Barcelona semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el jaw ghodwa fi Dubai?,weather,weather_forecast,arabizi
+Bech tsob el chté fi Cairo semaine hedhi?,weather,weather_forecast,arabizi
+Nheb nchouf prévisions météo mta3 Paris.,weather,weather_forecast,arabizi
+Chnowa el météo lel weekend fi Roma?,weather,weather_forecast,arabizi
+Bech tkoun fama chams fi London les jours jeyin?,weather,weather_forecast,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Istanbul?,weather,weather_forecast,arabizi
+El température bech tahbet fi Tunis semaine jeya?,weather,weather_forecast,arabizi
+Chnowa el météo fi Paris nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el jaw fi Roma nhar 3 avril?,weather,weather_by_date,arabizi
+Nheb na3ref météo fi London nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi Istanbul nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi Tunis lel date 20 octobre?,weather,weather_by_date,arabizi
+Chnowa el jaw fi Barcelona nhar 10 août?,weather,weather_by_date,arabizi
+Bech ykoun el ta9ess bered fi Dubai nhar 14 février?,weather,weather_by_date,arabizi
+Chnowa el météo fi Cairo nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el ta9ess fi Paris nhar 12 mars?,weather,weather_by_date,arabizi
+Nheb na3ref el ta9es fi Roma nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi London nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi Istanbul lel date 7 septembre?,weather,weather_by_date,arabizi
+Chnowa el ta9es fi Tunis nhar 10 août?,weather,weather_by_date,arabizi
+Bech ykoun el ta9es bared fi Barcelona nhar 5 novembre?,weather,weather_by_date,arabizi
+Chnowa el météo fi Dubai nhar 25 décembre?,weather,weather_by_date,arabizi
+Kifeh bech ykoun el ta9es fi Cairo nhar 30 juillet?,weather,weather_by_date,arabizi
+Nheb na3ref météo fi Paris nhar 1 janvier.,weather,weather_by_date,arabizi
+Bech tsob el chte fi Roma nhar 14 février?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévisions fi London lel date 18 juin?,weather,weather_by_date,arabizi
+Chnowa el jaw fi Istanbul nhar 10 août?,weather,weather_by_date,arabizi

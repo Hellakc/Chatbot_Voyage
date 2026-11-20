@@ -1,0 +1,251 @@
+text,intent,sub_intent,language
+Je voudrais réserver un vol pour Paris.,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Rome ?,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Londres.,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Istanbul ?,reservation,flight,fr
+"J'aimerais partir à Tunis demain, quelles places sont disponibles ?",reservation,flight,fr
+Il me faut une réservation d'avion pour Barcelone.,reservation,flight,fr
+Avez-vous des vols disponibles pour Dubaï cette semaine ?,reservation,flight,fr
+Je voudrais réserver un vol pour Le Caire.,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Paris ?,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Rome.,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Londres ?,reservation,flight,fr
+"J'aimerais partir à Istanbul demain, quelles places sont disponibles ?",reservation,flight,fr
+Il me faut une réservation d'avion pour Tunis.,reservation,flight,fr
+Je voudrais réserver une chambre à Paris.,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Rome ?,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Londres.,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Istanbul ?,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Tunis.,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Barcelone.,reservation,hotel,fr
+Je souhaite réserver une chambre avec petit-déjeuner à Dubaï.,reservation,hotel,fr
+Je voudrais réserver une chambre à Le Caire.,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Paris ?,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Rome.,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Londres ?,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Istanbul.,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Tunis.,reservation,hotel,fr
+Je voudrais organiser un séjour en Tunisie.,reservation,organized_trip,fr
+Pouvez-vous me proposer un circuit touristique en Italie ?,reservation,organized_trip,fr
+J'aimerais réserver un voyage organisé pour Maroc.,reservation,organized_trip,fr
+Je cherche un forfait voyage pour découvrir Turquie.,reservation,organized_trip,fr
+Est-il possible d'organiser un séjour en famille en Japon ?,reservation,organized_trip,fr
+Je souhaite partir une semaine en Espagne.,reservation,organized_trip,fr
+Avez-vous des offres de circuits pour Grèce ?,reservation,organized_trip,fr
+Je voudrais organiser un séjour en Égypte.,reservation,organized_trip,fr
+Pouvez-vous me proposer un circuit touristique en Tunisie ?,reservation,organized_trip,fr
+J'aimerais réserver un voyage organisé pour Italie.,reservation,organized_trip,fr
+Je cherche un forfait voyage pour découvrir Maroc.,reservation,organized_trip,fr
+Est-il possible d'organiser un séjour en famille en Turquie ?,reservation,organized_trip,fr
+Je souhaite partir une semaine en Japon.,reservation,organized_trip,fr
+Je voudrais louer une voiture à Paris.,reservation,car_rental,fr
+Est-il possible de réserver un véhicule à Rome ?,reservation,car_rental,fr
+Je cherche une voiture de location pour cinq jours à Londres.,reservation,car_rental,fr
+Pouvez-vous me proposer un véhicule disponible à Istanbul ?,reservation,car_rental,fr
+J'aimerais récupérer une voiture à l'aéroport de Tunis.,reservation,car_rental,fr
+Je souhaite réserver une voiture pour mon séjour à Barcelone.,reservation,car_rental,fr
+Avez-vous des voitures à louer à Dubaï ?,reservation,car_rental,fr
+Je voudrais louer une voiture à Le Caire.,reservation,car_rental,fr
+Est-il possible de réserver un véhicule à Paris ?,reservation,car_rental,fr
+Je cherche une voiture de location pour cinq jours à Rome.,reservation,car_rental,fr
+Pouvez-vous me proposer un véhicule disponible à Londres ?,reservation,car_rental,fr
+J'aimerais récupérer une voiture à l'aéroport de Istanbul.,reservation,car_rental,fr
+Quels documents faut-il fournir pour effectuer une réservation ?,reservation,booking_info,fr
+Comment puis-je confirmer ma réservation ?,reservation,booking_info,fr
+Quelles informations sont nécessaires pour réserver ?,reservation,booking_info,fr
+Est-ce qu'un acompte est demandé lors de la réservation ?,reservation,booking_info,fr
+Puis-je connaître les conditions de paiement avant de réserver ?,reservation,booking_info,fr
+Comment savoir si ma réservation est bien confirmée ?,reservation,booking_info,fr
+Quelles sont les étapes pour finaliser une réservation ?,reservation,booking_info,fr
+I would like to book a flight to Paris.,reservation,flight,en
+Can you help me find a ticket to Rome?,reservation,flight,en
+I am looking for a flight from Tunis to London.,reservation,flight,en
+Is it possible to reserve a seat on a flight to Istanbul?,reservation,flight,en
+I need a plane ticket to Tunis for tomorrow.,reservation,flight,en
+What flights are available to Barcelona this week?,reservation,flight,en
+Could you help me purchase a flight ticket to Dubai?,reservation,flight,en
+I would like to book a flight to Cairo.,reservation,flight,en
+Can you help me find a ticket to Paris?,reservation,flight,en
+I am looking for a flight from Tunis to Rome.,reservation,flight,en
+Is it possible to reserve a seat on a flight to London?,reservation,flight,en
+I need a plane ticket to Istanbul for tomorrow.,reservation,flight,en
+What flights are available to Tunis this week?,reservation,flight,en
+I would like to book a hotel room in Paris.,reservation,hotel,en
+Can you suggest a hotel with available rooms in Rome?,reservation,hotel,en
+I need a room for two people in London.,reservation,hotel,en
+Is it possible to reserve a room for three nights in Istanbul?,reservation,hotel,en
+I am looking for accommodation in Tunis.,reservation,hotel,en
+Do you have any hotels available in Barcelona?,reservation,hotel,en
+I want to book a room with breakfast in Dubai.,reservation,hotel,en
+I would like to book a hotel room in Cairo.,reservation,hotel,en
+Can you suggest a hotel with available rooms in Paris?,reservation,hotel,en
+I need a room for two people in Rome.,reservation,hotel,en
+Is it possible to reserve a room for three nights in London?,reservation,hotel,en
+I am looking for accommodation in Istanbul.,reservation,hotel,en
+Do you have any hotels available in Tunis?,reservation,hotel,en
+I would like to arrange a trip to Tunisia.,reservation,organized_trip,en
+Can you suggest an organized tour in Italy?,reservation,organized_trip,en
+I am looking for a travel package to Morocco.,reservation,organized_trip,en
+Is it possible to book a family holiday in Turkey?,reservation,organized_trip,en
+I want to spend a week in Japan.,reservation,organized_trip,en
+Could you help me plan a guided trip around Spain?,reservation,organized_trip,en
+What tour packages do you offer for Greece?,reservation,organized_trip,en
+I would like to arrange a trip to Egypt.,reservation,organized_trip,en
+Can you suggest an organized tour in Tunisia?,reservation,organized_trip,en
+I am looking for a travel package to Italy.,reservation,organized_trip,en
+Is it possible to book a family holiday in Morocco?,reservation,organized_trip,en
+I want to spend a week in Turkey.,reservation,organized_trip,en
+Could you help me plan a guided trip around Japan?,reservation,organized_trip,en
+I would like to rent a car in Paris.,reservation,car_rental,en
+Can I book a rental car in Rome?,reservation,car_rental,en
+I need a car for five days in London.,reservation,car_rental,en
+What vehicles are available for rent in Istanbul?,reservation,car_rental,en
+I would like to pick up a rental car at Tunis airport.,reservation,car_rental,en
+Can you help me reserve a car for my stay in Barcelona?,reservation,car_rental,en
+Are there any cars available to rent in Dubai?,reservation,car_rental,en
+I would like to rent a car in Cairo.,reservation,car_rental,en
+Can I book a rental car in Paris?,reservation,car_rental,en
+I need a car for five days in Rome.,reservation,car_rental,en
+What vehicles are available for rent in London?,reservation,car_rental,en
+I would like to pick up a rental car at Istanbul airport.,reservation,car_rental,en
+What documents do I need to make a booking?,reservation,booking_info,en
+How can I confirm my reservation?,reservation,booking_info,en
+What information is required to book?,reservation,booking_info,en
+Do I have to pay a deposit when making a reservation?,reservation,booking_info,en
+Could you explain the payment conditions before I book?,reservation,booking_info,en
+How can I check whether my booking is confirmed?,reservation,booking_info,en
+What are the steps to complete a reservation?,reservation,booking_info,en
+أريد حجز تذكرة طيران إلى باريس.,reservation,flight,ar
+هل يمكنني حجز رحلة إلى روما؟,reservation,flight,ar
+أبحث عن رحلة من تونس إلى لندن.,reservation,flight,ar
+هل تساعدونني في شراء تذكرة إلى إسطنبول؟,reservation,flight,ar
+أحتاج إلى تذكرة سفر إلى تونس غداً.,reservation,flight,ar
+ما الرحلات المتاحة إلى برشلونة هذا الأسبوع؟,reservation,flight,ar
+أرغب في حجز مقعد على متن رحلة إلى دبي.,reservation,flight,ar
+أريد حجز تذكرة طيران إلى القاهرة.,reservation,flight,ar
+هل يمكنني حجز رحلة إلى باريس؟,reservation,flight,ar
+أبحث عن رحلة من تونس إلى روما.,reservation,flight,ar
+هل تساعدونني في شراء تذكرة إلى لندن؟,reservation,flight,ar
+أحتاج إلى تذكرة سفر إلى إسطنبول غداً.,reservation,flight,ar
+ما الرحلات المتاحة إلى تونس هذا الأسبوع؟,reservation,flight,ar
+أريد حجز غرفة في فندق في باريس.,reservation,hotel,ar
+هل يمكنكم اقتراح فندق متاح في روما؟,reservation,hotel,ar
+أبحث عن غرفة لشخصين في لندن.,reservation,hotel,ar
+هل يمكن حجز غرفة لمدة ثلاث ليال في إسطنبول؟,reservation,hotel,ar
+أحتاج إلى مكان للإقامة في تونس.,reservation,hotel,ar
+ما الفنادق التي تتوفر فيها غرف في برشلونة؟,reservation,hotel,ar
+أرغب في حجز غرفة مع وجبة الإفطار في دبي.,reservation,hotel,ar
+أريد حجز غرفة في فندق في القاهرة.,reservation,hotel,ar
+هل يمكنكم اقتراح فندق متاح في باريس؟,reservation,hotel,ar
+أبحث عن غرفة لشخصين في روما.,reservation,hotel,ar
+هل يمكن حجز غرفة لمدة ثلاث ليال في لندن؟,reservation,hotel,ar
+أحتاج إلى مكان للإقامة في إسطنبول.,reservation,hotel,ar
+ما الفنادق التي تتوفر فيها غرف في تونس؟,reservation,hotel,ar
+أريد تنظيم رحلة إلى تونس.,reservation,organized_trip,ar
+هل يمكنكم اقتراح برنامج سياحي في إيطاليا؟,reservation,organized_trip,ar
+أبحث عن عرض سفر منظم إلى المغرب.,reservation,organized_trip,ar
+أرغب في حجز عطلة عائلية في تركيا.,reservation,organized_trip,ar
+أريد قضاء أسبوع في اليابان.,reservation,organized_trip,ar
+هل تساعدونني في تنظيم جولة سياحية في إسبانيا؟,reservation,organized_trip,ar
+ما عروض الرحلات المتوفرة إلى اليونان؟,reservation,organized_trip,ar
+أريد تنظيم رحلة إلى مصر.,reservation,organized_trip,ar
+هل يمكنكم اقتراح برنامج سياحي في تونس؟,reservation,organized_trip,ar
+أبحث عن عرض سفر منظم إلى إيطاليا.,reservation,organized_trip,ar
+أرغب في حجز عطلة عائلية في المغرب.,reservation,organized_trip,ar
+أريد قضاء أسبوع في تركيا.,reservation,organized_trip,ar
+أريد استئجار سيارة في باريس.,reservation,car_rental,ar
+هل يمكن حجز سيارة للإيجار في روما؟,reservation,car_rental,ar
+أحتاج إلى سيارة لمدة خمسة أيام في لندن.,reservation,car_rental,ar
+ما السيارات المتاحة للكراء في إسطنبول؟,reservation,car_rental,ar
+أرغب في استلام السيارة من مطار تونس.,reservation,car_rental,ar
+هل تساعدونني في حجز سيارة طوال إقامتي في برشلونة؟,reservation,car_rental,ar
+هل تتوفر سيارات للإيجار في دبي؟,reservation,car_rental,ar
+أريد استئجار سيارة في القاهرة.,reservation,car_rental,ar
+هل يمكن حجز سيارة للإيجار في باريس؟,reservation,car_rental,ar
+أحتاج إلى سيارة لمدة خمسة أيام في روما.,reservation,car_rental,ar
+ما السيارات المتاحة للكراء في لندن؟,reservation,car_rental,ar
+أرغب في استلام السيارة من مطار إسطنبول.,reservation,car_rental,ar
+ما الوثائق المطلوبة لإجراء الحجز؟,reservation,booking_info,ar
+كيف يمكنني تأكيد الحجز؟,reservation,booking_info,ar
+ما المعلومات التي يجب تقديمها لإتمام الحجز؟,reservation,booking_info,ar
+هل يجب دفع تسبيق عند الحجز؟,reservation,booking_info,ar
+هل يمكن معرفة شروط الدفع قبل إجراء الحجز؟,reservation,booking_info,ar
+كيف أتأكد من أن حجزي قد تم تأكيده؟,reservation,booking_info,ar
+ما الخطوات اللازمة لإتمام عملية الحجز؟,reservation,booking_info,ar
+Nheb nréservi billet d'avion l Paris.,reservation,flight,arabizi
+Nheb na3mel réservation vol l Roma.,reservation,flight,arabizi
+Fama vol men Tunis l London?,reservation,flight,arabizi
+Tnajem t3aweni ne7jez ticket l Istanbul?,reservation,flight,arabizi
+Nlawwej 3la vol l Tunis ghodwa.,reservation,flight,arabizi
+Chnowa les vols disponibles l Barcelona semaine hedhi?,reservation,flight,arabizi
+Nheb nechri billet tayara l Dubai.,reservation,flight,arabizi
+Nheb ne7jez billet d'avion l Cairo.,reservation,flight,arabizi
+Nheb na3mel réservation vol l Paris.,reservation,flight,arabizi
+Fama vol men Tunis l Roma?,reservation,flight,arabizi
+Tnajem t3aweni ne7jez ticket l London?,reservation,flight,arabizi
+Nlawwej 3la vol l Istanbul ghodwa.,reservation,flight,arabizi
+Chnowa les vols disponibles l Tunis semaine hedhi?,reservation,flight,arabizi
+Nheb ne7jez chambre fi hotel fi Paris.,reservation,hotel,arabizi
+Tnajem t9olli 3la hotel disponible fi Roma?,reservation,hotel,arabizi
+Nlawwej 3la chambre zouz personnes fi London.,reservation,hotel,arabizi
+Nheb na3mel réservation 3 nuits fi Istanbul.,reservation,hotel,arabizi
+Fama hébergement disponible fi Tunis?,reservation,hotel,arabizi
+Nheb chambre avec petit déjeuner fi Barcelona.,reservation,hotel,arabizi
+3andi séjour fi Dubai w nheb ne7jez hotel.,reservation,hotel,arabizi
+Nheb nréservi chambre fi hotel fi Cairo.,reservation,hotel,arabizi
+Tnajem t9olli 3la hotel disponible fi Paris?,reservation,hotel,arabizi
+Nlawwej 3la chambre zouz personnes fi Roma.,reservation,hotel,arabizi
+Nheb na3mel réservation 3 nuits fi London.,reservation,hotel,arabizi
+Fama hébergement disponible fi Istanbul?,reservation,hotel,arabizi
+Nheb chambre avec petit déjeuner fi Tunis.,reservation,hotel,arabizi
+Nheb norganizi séjour fi Tounes.,reservation,organized_trip,arabizi
+Tnajem ta9tara7 3liya circuit fi Italia?,reservation,organized_trip,arabizi
+Nlawwej 3la voyage organisé l Maroc.,reservation,organized_trip,arabizi
+Nheb na3mel voyage m3a 3ayelti l Turkia.,reservation,organized_trip,arabizi
+Nheb nemchi semaine l Japon.,reservation,organized_trip,arabizi
+T3awnouni nratteb safra l Espagne?,reservation,organized_trip,arabizi
+Chnowa les offres voyage l Greece?,reservation,organized_trip,arabizi
+Nheb norganizi séjour fi Masr.,reservation,organized_trip,arabizi
+Tnajem ta9tar7 3liya circuit fi Tounes?,reservation,organized_trip,arabizi
+Nlawwej 3la voyage organisé l Italia.,reservation,organized_trip,arabizi
+Nheb na3mel voyage m3a 3ayelti l Maroc.,reservation,organized_trip,arabizi
+Nheb nemchi semaine l Turkia.,reservation,organized_trip,arabizi
+Nheb nékri karhba fi Paris.,reservation,car_rental,arabizi
+Tnajem tékrili voiture fi Roma?,reservation,car_rental,arabizi
+Nlawwej 3la karhba nékriha 5 ayyem fi London.,reservation,car_rental,arabizi
+Fama voiture disponible lel location fi Istanbul?,reservation,car_rental,arabizi
+Nheb nékri karhba men matar Tunis.,reservation,car_rental,arabizi
+Nheb nékri voiture période séjour mte3i fi Barcelona.,reservation,car_rental,arabizi
+Chnowa les voitures disponibles lel location fi Dubai?,reservation,car_rental,arabizi
+Nheb nékri karhba fi Cairo.,reservation,car_rental,arabizi
+Tnajem te7jezli voiture fi Paris?,reservation,car_rental,arabizi
+Nlawwej 3la karhba nkariha 5 iyem fi Roma.,reservation,car_rental,arabizi
+Fama voiture disponible lel location fi London?,reservation,car_rental,arabizi
+Nheb nestalem karhba men matar Istanbul.,reservation,car_rental,arabizi
+Chnowa les documents elli lezmini bech na3mel réservation?,reservation,booking_info,arabizi
+Kifeh najem n2akked réservation mte3i?,reservation,booking_info,arabizi
+Chnowa les informations elli lezma lel réservation?,reservation,booking_info,arabizi
+Lazemni n5aless acompte wa9t réservation?,reservation,booking_info,arabizi
+Nheb na3ref les conditions de paiement 9bal ma nréservi.,reservation,booking_info,arabizi
+Kifeh net2akked ely réservation c'est bon valider?,reservation,booking_info,arabizi
+Chnowa les étapes bech nkammel réservation?,reservation,booking_info,arabizi
+Je voudrais réserver un vol pour Paris s'il vous plaît,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Rome s'il vous plaît,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Londres s'il vous plaît,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Istanbul s'il vous plaît,reservation,flight,fr
+"J'aimerais partir à Tunis demain, quelles places sont disponibles s'il vous plaît",reservation,flight,fr
+Il me faut une réservation d'avion pour Barcelone s'il vous plaît,reservation,flight,fr
+Avez-vous des vols disponibles pour Dubaï cette semaine s'il vous plaît,reservation,flight,fr
+Je voudrais réserver un vol pour Le Caire s'il vous plaît,reservation,flight,fr
+Est-il possible de trouver un billet d'avion à destination de Paris s'il vous plaît,reservation,flight,fr
+Je cherche un vol au départ de Tunis vers Rome s'il vous plaît,reservation,flight,fr
+Pouvez-vous m'aider à acheter un billet pour Londres s'il vous plaît,reservation,flight,fr
+"J'aimerais partir à Istanbul demain, quelles places sont disponibles s'il vous plaît",reservation,flight,fr
+Il me faut une réservation d'avion pour Tunis s'il vous plaît,reservation,flight,fr
+Je voudrais réserver une chambre à Paris s'il vous plaît,reservation,hotel,fr
+Pouvez-vous me proposer un hôtel à Rome s'il vous plaît,reservation,hotel,fr
+Je cherche une chambre pour deux personnes à Londres s'il vous plaît,reservation,hotel,fr
+Est-il possible de réserver trois nuits dans un hôtel à Istanbul s'il vous plaît,reservation,hotel,fr
+J'aimerais connaître les hôtels disponibles à Tunis s'il vous plaît,reservation,hotel,fr
+Il me faut un hébergement pour mon séjour à Barcelone s'il vous plaît,reservation,hotel,fr
+Je souhaite réserver une chambre avec petit-déjeuner à Dubaï s'il vous plaît,reservation,hotel,fr

@@ -1,0 +1,17 @@
+intent,sub_intent,description
+reservation,flight,Reservation de billets d'avion
+reservation,hotel,Reservation d'hotel
+reservation,organized_trip,Reservation de voyage organise
+reservation,car_rental,Reservation de location de voiture
+reservation,booking_info,Informations sur la procedure de reservation
+cancellation,flight,Annulation de vol
+cancellation,hotel,Annulation d'hotel
+cancellation,organized_trip,Annulation de voyage organise
+cancellation,car_rental,Annulation de location de voiture
+gastronomy,traditional_food,Plats traditionnels
+gastronomy,local_specialties,Specialites culinaires locales
+gastronomy,food_recommendations,Recommandations gastronomiques
+gastronomy,food_culture,Culture et habitudes culinaires
+weather,current_weather,Meteo actuelle
+weather,weather_forecast,Previsions meteorologiques
+weather,weather_by_date,Meteo a une date precise
