@@ -1,0 +1,546 @@
+
+==================================================
+TRAVEL AGENCY KNOWLEDGE BASE
+==================================================
+
+IMPORTANT NOTICE
+
+This is a fictional travel agency database created exclusively for an academic chatbot project.
+
+All flight numbers, schedules, prices, hotels, packages, rental vehicles, and availability information are simulated.
+
+They do not represent real offers or real-time availability.
+
+Currency: EUR (Euro).
+
+Agency name: DreamTravel Tunisia.
+
+==================================================
+1. FLIGHT RESERVATION
+==================================================
+
+1.1 GENERAL INFORMATION
+
+A flight reservation requires:
+- Departure city.
+- Destination city.
+- Departure date.
+- Number of passengers.
+
+Optional information:
+- Preferred departure time.
+- Preferred airline.
+- Travel class.
+- Return date.
+- Baggage requirements.
+
+The chatbot must ask for missing mandatory information before providing a relevant recommendation.
+
+1.2 FICTIONAL FLIGHT CATALOG
+
+FLIGHT F001
+
+Airline: Tunisair
+Flight number: TU701
+Departure: Tunis (TUN)
+Destination: Paris (CDG)
+Departure time: 08:30
+Arrival time: 11:05
+Duration: 2 hours 35 minutes
+Price: 180 EUR
+Class: Economy
+Baggage: 23 kg checked baggage
+Availability: Simulated availability
+
+FLIGHT F002
+
+Airline: Nouvelair
+Flight number: BJ510
+Departure: Tunis (TUN)
+Destination: Paris (CDG)
+Departure time: 14:20
+Arrival time: 16:55
+Duration: 2 hours 35 minutes
+Price: 155 EUR
+Class: Economy
+Baggage: 20 kg checked baggage
+Availability: Simulated availability
+
+FLIGHT F003
+
+Airline: Tunisair
+Flight number: TU750
+Departure: Tunis (TUN)
+Destination: Rome (FCO)
+Departure time: 09:15
+Arrival time: 11:00
+Duration: 1 hour 45 minutes
+Price: 125 EUR
+Class: Economy
+Baggage: 23 kg checked baggage
+Availability: Simulated availability
+
+FLIGHT F004
+
+Airline: Nouvelair
+Flight number: BJ620
+Departure: Tunis (TUN)
+Destination: Istanbul (IST)
+Departure time: 10:00
+Arrival time: 13:30
+Duration: 2 hours 30 minutes
+Price: 210 EUR
+Class: Economy
+Baggage: 20 kg checked baggage
+Availability: Simulated availability
+
+FLIGHT F005
+
+Airline: Tunisair
+Flight number: TU900
+Departure: Tunis (TUN)
+Destination: London (LHR)
+Departure time: 07:45
+Arrival time: 10:30
+Duration: 2 hours 45 minutes
+Price: 245 EUR
+Class: Economy
+Baggage: 23 kg checked baggage
+Availability: Simulated availability
+
+FLIGHT F006
+
+Airline: Nouvelair
+Flight number: BJ800
+Departure: Tunis (TUN)
+Destination: Djerba (DJE)
+Departure time: 16:00
+Arrival time: 17:00
+Duration: 1 hour
+Price: 95 EUR
+Class: Economy
+Baggage: 20 kg checked baggage
+Availability: Simulated availability
+
+1.3 FLIGHT PRICES
+
+All prices are fictional reference prices per passenger for a one-way economy ticket.
+
+Prices may vary according to travel dates, airline, class, and baggage requirements.
+
+A return ticket may have a different price.
+
+The chatbot must not calculate or guarantee a real ticket price.
+
+1.4 FLIGHT BOOKING PROCESS
+
+A flight reservation normally involves:
+
+1. Selecting the departure and destination cities.
+2. Choosing a travel date.
+3. Comparing available simulated flights.
+4. Selecting the preferred flight.
+5. Providing passenger information.
+6. Reviewing baggage and fare conditions.
+7. Confirming payment with the travel provider.
+
+Passenger information may include:
+- First name.
+- Last name.
+- Date of birth.
+- Nationality.
+- Passport information when required.
+
+The chatbot must not request sensitive passport information in this academic prototype.
+
+==================================================
+2. HOTEL RESERVATION
+==================================================
+
+2.1 GENERAL INFORMATION
+
+A hotel reservation requires:
+- Destination or hotel location.
+- Check-in date.
+- Check-out date.
+- Number of guests.
+- Number of rooms.
+
+Optional preferences:
+- Hotel category.
+- Maximum budget per night.
+- Breakfast included.
+- Swimming pool.
+- Free Wi-Fi.
+- Parking.
+
+2.2 FICTIONAL HOTEL CATALOG
+
+HOTEL H001
+
+Name: Paris Central Hotel
+City: Paris
+Category: 3 stars
+Room type: Standard double room
+Price: 110 EUR per night
+Breakfast: Not included
+Wi-Fi: Free
+Swimming pool: No
+Availability: Simulated availability
+
+HOTEL H002
+
+Name: Eiffel Comfort Hotel
+City: Paris
+Category: 4 stars
+Room type: Superior double room
+Price: 165 EUR per night
+Breakfast: Included
+Wi-Fi: Free
+Swimming pool: Yes
+Availability: Simulated availability
+
+HOTEL H003
+
+Name: Roma Classic Hotel
+City: Rome
+Category: 3 stars
+Room type: Standard double room
+Price: 95 EUR per night
+Breakfast: Included
+Wi-Fi: Free
+Swimming pool: No
+Availability: Simulated availability
+
+HOTEL H004
+
+Name: Rome Garden Palace
+City: Rome
+Category: 4 stars
+Room type: Deluxe double room
+Price: 150 EUR per night
+Breakfast: Included
+Wi-Fi: Free
+Swimming pool: Yes
+Availability: Simulated availability
+
+HOTEL H005
+
+Name: Istanbul Bosphorus Hotel
+City: Istanbul
+Category: 4 stars
+Room type: Standard double room
+Price: 120 EUR per night
+Breakfast: Included
+Wi-Fi: Free
+Swimming pool: Yes
+Availability: Simulated availability
+
+HOTEL H006
+
+Name: Djerba Beach Resort
+City: Djerba
+Category: 4 stars
+Room type: Sea-view double room
+Price: 135 EUR per night
+Breakfast: Included
+Wi-Fi: Free
+Swimming pool: Yes
+Availability: Simulated availability
+
+HOTEL H007
+
+Name: London City Stay
+City: London
+Category: 3 stars
+Room type: Standard double room
+Price: 145 EUR per night
+Breakfast: Not included
+Wi-Fi: Free
+Swimming pool: No
+Availability: Simulated availability
+
+2.3 HOTEL RESERVATION CONDITIONS
+
+Hotel prices are fictional prices per room per night.
+
+The total accommodation cost depends on:
+- Number of nights.
+- Number of rooms.
+- Room category.
+- Included services.
+
+Check-in time: 14:00.
+Check-out time: 11:00.
+
+The chatbot must ask for both check-in and check-out dates.
+
+The chatbot must not claim that a room is actually available.
+
+==================================================
+3. TRAVEL PACKAGE RESERVATION
+==================================================
+
+3.1 GENERAL INFORMATION
+
+A travel package may include:
+- Transportation.
+- Hotel accommodation.
+- Breakfast or meals.
+- Guided tours.
+- Optional activities.
+
+A package request requires:
+- Departure location.
+- Destination.
+- Departure date.
+- Return date.
+- Number of travelers.
+- Approximate budget.
+
+3.2 FICTIONAL TRAVEL PACKAGES
+
+PACKAGE P001
+
+Name: Paris Discovery
+Destination: Paris
+Duration: 4 days / 3 nights
+Included services:
+- Return flight from Tunis.
+- Three nights in a 3-star hotel.
+- Breakfast.
+- Guided city tour.
+Price: 520 EUR per person
+Availability: Simulated availability
+
+PACKAGE P002
+
+Name: Rome Cultural Escape
+Destination: Rome
+Duration: 5 days / 4 nights
+Included services:
+- Return flight from Tunis.
+- Four nights in a 3-star hotel.
+- Breakfast.
+- Guided historical city tour.
+Price: 590 EUR per person
+Availability: Simulated availability
+
+PACKAGE P003
+
+Name: Istanbul Discovery
+Destination: Istanbul
+Duration: 6 days / 5 nights
+Included services:
+- Return flight from Tunis.
+- Five nights in a 4-star hotel.
+- Breakfast.
+- Bosphorus sightseeing tour.
+Price: 720 EUR per person
+Availability: Simulated availability
+
+PACKAGE P004
+
+Name: Djerba Beach Holiday
+Destination: Djerba
+Duration: 5 days / 4 nights
+Included services:
+- Transportation from Tunis.
+- Four nights in a 4-star beach resort.
+- Breakfast.
+- Swimming pool access.
+Price: 450 EUR per person
+Availability: Simulated availability
+
+PACKAGE P005
+
+Name: London City Experience
+Destination: London
+Duration: 5 days / 4 nights
+Included services:
+- Return flight from Tunis.
+- Four nights in a 3-star hotel.
+- Breakfast.
+- Guided city tour.
+Price: 850 EUR per person
+Availability: Simulated availability
+
+3.3 PACKAGE CONDITIONS
+
+Package prices are fictional reference prices per person.
+
+Prices may depend on:
+- Travel dates.
+- Number of travelers.
+- Hotel category.
+- Included activities.
+- Transportation options.
+
+The chatbot must explain what is included and what is not included in a package.
+
+==================================================
+4. CAR RENTAL RESERVATION
+==================================================
+
+4.1 GENERAL INFORMATION
+
+A car rental request requires:
+- Pickup location.
+- Pickup date.
+- Return date.
+- Vehicle category.
+
+Optional information:
+- Pickup time.
+- Return time.
+- Transmission preference.
+- Driver age.
+
+4.2 FICTIONAL VEHICLE CATALOG
+
+CAR C001
+
+Model: Economy Compact
+Category: Economy
+Transmission: Manual
+Seats: 5
+Price: 25 EUR per day
+Air conditioning: Yes
+Availability: Simulated availability
+
+CAR C002
+
+Model: City Automatic
+Category: Compact
+Transmission: Automatic
+Seats: 5
+Price: 35 EUR per day
+Air conditioning: Yes
+Availability: Simulated availability
+
+CAR C003
+
+Model: Family Sedan
+Category: Sedan
+Transmission: Manual
+Seats: 5
+Price: 45 EUR per day
+Air conditioning: Yes
+Availability: Simulated availability
+
+CAR C004
+
+Model: Premium SUV
+Category: SUV
+Transmission: Automatic
+Seats: 5
+Price: 70 EUR per day
+Air conditioning: Yes
+Availability: Simulated availability
+
+4.3 CAR RENTAL CONDITIONS
+
+All rental prices are fictional prices per vehicle per day.
+
+A rental may require:
+- Valid driving license.
+- Identification document.
+- Security deposit.
+- Insurance selection.
+- Driver age verification.
+
+Minimum driver age: 21 years.
+
+A security deposit may be required depending on the rental provider.
+
+The chatbot must not invent a deposit amount.
+
+The chatbot must not confirm vehicle availability.
+
+==================================================
+5. PAYMENT AND CANCELLATION
+==================================================
+
+5.1 PAYMENT
+
+The fictional travel agency accepts the following payment methods:
+- Bank card.
+- Bank transfer.
+- Cash payment at the agency.
+
+Actual payment processing is not implemented in this prototype.
+
+The chatbot must never request bank card numbers, passwords, or security codes.
+
+5.2 CANCELLATION
+
+Flight cancellation conditions depend on the airline and fare type.
+
+Hotel cancellation conditions depend on the selected hotel and rate.
+
+Travel package cancellation conditions depend on the package provider.
+
+Car rental cancellation conditions depend on the rental provider.
+
+The chatbot must not promise a refund or free cancellation unless the specific conditions are explicitly available in the knowledge base.
+
+==================================================
+6. GENERAL TRAVEL INFORMATION
+==================================================
+
+6.1 BAGGAGE
+
+Baggage allowances depend on the airline and ticket type.
+
+The fictional flight catalog specifies the checked baggage allowance for each flight.
+
+Additional baggage may require an extra fee.
+
+The chatbot must not invent additional baggage prices.
+
+6.2 TRAVEL DOCUMENTS
+
+Travelers should verify:
+- Passport validity.
+- Visa requirements.
+- Entry requirements.
+- Airline documentation rules.
+
+Requirements depend on the destination and nationality.
+
+The chatbot must not provide a definitive visa decision.
+
+6.3 TRAVEL DATES
+
+Users should provide dates in a clear format whenever possible.
+
+The chatbot can interpret relative dates such as tomorrow or next week using its date normalization component.
+
+For hotel and car rental reservations, the chatbot should request both start and end dates.
+
+==================================================
+7. CHATBOT BEHAVIOR AND LIMITATIONS
+==================================================
+
+The chatbot must:
+
+- Identify the requested reservation category.
+- Ask for missing mandatory information.
+- Retrieve relevant information from this knowledge base.
+- Provide concise answers based on retrieved passages.
+- Clearly identify fictional prices as simulation data.
+- Never invent schedules, prices, hotel details, or availability.
+- Never claim that a reservation has been confirmed.
+- Never generate fake booking confirmation numbers.
+- Explain when requested information is not available.
+- Avoid requesting sensitive payment or passport information.
+
+All catalog entries are fictional examples.
+
+The availability field is simulated and must never be interpreted as a real-time availability check.
+
+The chatbot is an academic informational prototype and does not perform actual bookings, payments, ticket issuance, or transactions.
+
+==================================================
+END OF KNOWLEDGE BASE
+==================================================

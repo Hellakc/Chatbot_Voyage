@@ -1,0 +1,31 @@
+
+{
+  "ORIGIN": {
+    "description": "Ville ou pays de départ",
+    "examples": ["Tunis", "London", "Paris"]
+  },
+  "DESTINATION": {
+    "description": "Ville ou pays de destination",
+    "examples": ["Paris", "Rome", "Turkey"]
+  },
+  "LOCATION": {
+    "description": "Ville, pays ou lieu mentionné sans rôle de départ ou destination clairement établi",
+    "examples": ["Sousse", "Tunisia", "Hammamet"]
+  },
+  "DATE": {
+    "description": "Date absolue ou relative",
+    "examples": ["tomorrow", "25 December", "demain"]
+  },
+  "TIME": {
+    "description": "Heure ou moment précis",
+    "examples": ["10:30", "at noon", "à 14h"]
+  },
+  "AIRLINE": {
+    "description": "Nom d'une compagnie aérienne",
+    "examples": ["Tunisair", "Air France"]
+  },
+  "HOTEL": {
+    "description": "Nom d'un hôtel",
+    "examples": ["Hotel Africa"]
+  }
+}

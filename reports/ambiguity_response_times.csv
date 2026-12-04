@@ -1,0 +1,6 @@
+﻿message,intent,stage,clarification,response_time_seconds,under_2_seconds,answer
+Je veux voyager.,None,awaiting_clarification,True,0.026,True,Pouvez-vous préciser votre demande de voyage ?
+Je veux réserver.,None,awaiting_clarification,True,0.026,True,Pouvez-vous préciser votre demande de voyage ?
+Je veux partir demain.,None,awaiting_clarification,True,0.036,True,Pouvez-vous préciser votre demande de voyage ?
+I want to book something.,None,awaiting_clarification,True,0.024,True,Could you clarify your travel request?
+N7eb nsafar.,None,awaiting_clarification,True,0.0,True,Tnajjem twadha7 demande mte3ek?

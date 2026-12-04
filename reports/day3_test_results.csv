@@ -1,0 +1,155 @@
+﻿text,true_intent,predicted_intent,confidence,correct
+Tnajem tfassarli culture gastronomique mta3 Espagne?,gastronomy,gastronomy,0.9924745,True
+أبحث عن عرض سفر منظم إلى إيطاليا.,reservation,reservation,0.989565,True
+N7eb na3ref température tawa fi Tunis.,weather,weather,0.9951668,True
+أريد حجز تذكرة طيران إلى باريس.,reservation,reservation,0.9881781,True
+Comment se déroule un repas traditionnel en Maroc ?,gastronomy,gastronomy,0.99414355,True
+What are the eating habits in Greece?,gastronomy,gastronomy,0.99510777,True
+ما حالة الطقس المتوقعة في إسطنبول خلال عطلة نهاية الأسبوع؟,weather,weather,0.9954295,True
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Istanbul?,weather,weather,0.995349,True
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في باريس؟,gastronomy,gastronomy,0.9919984,True
+What is a traditional meal like in Italy?,gastronomy,gastronomy,0.99440384,True
+Can I book a rental car in Rome?,reservation,reservation,0.98719007,True
+Please cancel my accommodation in Barcelona.,cancellation,cancellation,0.98660094,True
+Nheb nékri karhba men matar Tunis.,reservation,cancellation,0.8815644,False
+Lazemni nelghi vacances elli 5atatalhom fi Greece.,cancellation,cancellation,0.929362,True
+Chnowa najem nakel fi Tounes?,gastronomy,gastronomy,0.9949728,True
+ماذا يأكل الناس عادة في المغرب؟,gastronomy,gastronomy,0.9946926,True
+Nheb nékri voiture période séjour mte3i fi Barcelona.,reservation,reservation,0.96376383,True
+Y a-t-il du vent ou de la pluie à Barcelone en ce moment ?,weather,weather,0.99516416,True
+هل يمكن حجز غرفة لمدة ثلاث ليال في لندن؟,reservation,reservation,0.98911804,True
+Quelle météo est prévue à Paris le 25 décembre ?,weather,weather,0.9949799,True
+Que peut-on manger de particulier à Tunis ?,gastronomy,gastronomy,0.99103934,True
+Pouvez-vous supprimer ma réservation de chambre s'il vous plaît,cancellation,cancellation,0.9919744,True
+أريد إلغاء حجز الفندق في القاهرة.,cancellation,cancellation,0.9878876,True
+Is it hot in London at the moment?,weather,weather,0.9957411,True
+How important are family meals in Greece?,gastronomy,gastronomy,0.99417853,True
+في أي وقت يتناول السكان وجباتهم عادة في إيطاليا؟,gastronomy,gastronomy,0.9952107,True
+أريد استئجار سيارة في القاهرة.,reservation,reservation,0.9861616,True
+Which dishes should I try during my stay in Rome?,gastronomy,gastronomy,0.9927406,True
+Je veux annuler ma location de voiture à Dubaï.,cancellation,cancellation,0.98894954,True
+Comment annuler la chambre que j'ai réservée à Paris s'il vous plaît,cancellation,cancellation,0.9922988,True
+J'aimerais réserver un voyage organisé pour Italie.,reservation,reservation,0.9873826,True
+أحتاج إلى تذكرة سفر إلى إسطنبول غداً.,reservation,reservation,0.98857623,True
+Tnajem t3aweni ne7jez ticket l Istanbul?,reservation,reservation,0.9624098,True
+J'aimerais obtenir l'annulation de mon séjour s'il vous plaît,cancellation,cancellation,0.99234056,True
+Nheb néktachef el cuisine traditionnelle mta3 Masr.,gastronomy,gastronomy,0.9921789,True
+9addeh el repas m3a la famille mouhem fi Espagne?,gastronomy,gastronomy,0.97764367,True
+Chnowa les informations elli lezma lel réservation?,reservation,reservation,0.98013765,True
+I need to cancel my planned vacation in Greece.,cancellation,cancellation,0.9914404,True
+Tnajem tfassarli culture gastronomique mta3 Japon?,gastronomy,gastronomy,0.9909801,True
+ما توقعات الطقس في القاهرة بتاريخ 30 يوليو؟,weather,weather,0.99533206,True
+Pouvez-vous me donner les conditions météo à Paris aujourd'hui ?,weather,weather,0.9952312,True
+هل ستمطر في لندن يوم 14 فبراير؟,weather,weather,0.9957385,True
+"Finalement, je ne prendrai pas l'avion pour Tunis s'il vous plaît",cancellation,cancellation,0.99379915,True
+El réservation mte3i annuler?,cancellation,cancellation,0.9865324,True
+Est-ce qu'il va pleuvoir à Paris cette semaine ?,weather,weather,0.99566793,True
+Could you explain the payment conditions before I book?,reservation,reservation,0.9871144,True
+Will it be cold in Dubai on February 14?,weather,weather,0.9955943,True
+أحتاج إلى سيارة لمدة خمسة أيام في لندن.,reservation,reservation,0.9873295,True
+Comment puis-je annuler mon vol vers Le Caire ?,cancellation,cancellation,0.99200517,True
+Je voudrais annuler ma réservation d'hôtel à Le Caire.,cancellation,cancellation,0.9897975,True
+يجب أن ألغي العطلة المخطط لها في اليونان.,cancellation,cancellation,0.99061114,True
+What food would you recommend in Greece?,gastronomy,gastronomy,0.99514294,True
+Which food traditions are important in Turkey?,gastronomy,gastronomy,0.99462986,True
+What dishes are served during celebrations in Japan?,gastronomy,gastronomy,0.9935002,True
+Quelles sont les spécialités locales de Grèce ?,gastronomy,gastronomy,0.9942253,True
+Chnowa el météo fi Cairo nhar 25 décembre?,weather,weather,0.99538296,True
+Nlawwej 3ala plat local behi fi Maroc.,gastronomy,gastronomy,0.99386346,True
+Quel temps est prévu à Istanbul pour le week-end ?,weather,weather,0.9951519,True
+ماذا يمكن أن أتذوق من أكلات مميزة في إسطنبول؟,gastronomy,gastronomy,0.9920398,True
+Can you suggest an organized tour in Tunisia?,reservation,reservation,0.98966134,True
+Quelle est la météo actuelle à Le Caire ?,weather,weather,0.99564725,True
+Bech ykoun el ta9ess bered fi Dubai nhar 14 février?,weather,weather,0.9955623,True
+What will the weather be like in Paris tomorrow?,weather,weather,0.99565035,True
+Lazemni nelghi location mta3 séjour.,cancellation,cancellation,0.95521575,True
+I am not familiar with the local cuisine; what do you suggest?,gastronomy,gastronomy,0.9923873,True
+Tnajem ta3tini météo mta3 lyoum fi London?,weather,weather,0.995285,True
+B chnowa ma3roufa Masr fel mekla?,gastronomy,gastronomy,0.9672937,True
+Je ne peux plus voyager et je veux supprimer ma réservation de vol s'il vous plaît,cancellation,cancellation,0.99189466,True
+Je voudrais annuler ma réservation d'hôtel à Paris.,cancellation,cancellation,0.98990625,True
+Je voudrais réserver un vol pour Le Caire.,reservation,reservation,0.987615,True
+ما الأطباق التي تقدم في الأعياد في تركيا؟,gastronomy,gastronomy,0.99502075,True
+I need a car for five days in London.,reservation,reservation,0.9886761,True
+Il me faut un hébergement pour mon séjour à Barcelone.,reservation,reservation,0.98826456,True
+"Finalement, je ne louerai pas de voiture à Tunis.",cancellation,cancellation,0.9921033,True
+ما هي الأطباق التقليدية في مصر؟,gastronomy,gastronomy,0.99511343,True
+"J'aimerais partir à Istanbul demain, quelles places sont disponibles s'il vous plaît",reservation,reservation,0.9911034,True
+I would like to know the temperature in London now.,weather,weather,0.99526924,True
+Je dois annuler les vacances prévues en Grèce s'il vous plaît,cancellation,cancellation,0.99221367,True
+Finalement menich bech nekri karhba fi Barcelona.,cancellation,cancellation,0.6094284,True
+Nlawwej 3la chambre zouz personnes fi London.,reservation,reservation,0.96363175,True
+Can you forecast the weather in Istanbul for tomorrow morning?,weather,weather,0.99531907,True
+Pouvez-vous expliquer la culture gastronomique de Espagne ?,gastronomy,gastronomy,0.99280363,True
+Is it hot in Rome at the moment?,weather,weather,0.99563664,True
+I need to cancel my air travel reservation.,cancellation,cancellation,0.990194,True
+À quelle heure les habitants prennent-ils généralement leurs repas en Tunisie ?,gastronomy,gastronomy,0.99360996,True
+Pouvez-vous me donner les conditions météo à Londres aujourd'hui ?,weather,weather,0.9952728,True
+I want to spend a week in Turkey.,reservation,reservation,0.9885815,True
+Nheb norganizi séjour fi Masr.,reservation,reservation,0.9716822,True
+Je cherche une chambre pour deux personnes à Rome.,reservation,reservation,0.9875717,True
+ما هي أشهر التخصصات المحلية في مصر؟,gastronomy,gastronomy,0.9951934,True
+Chnowa les habitudes alimentaires fi Masr?,gastronomy,gastronomy,0.993818,True
+Quel temps fera-t-il à Paris le 12 mars ?,weather,weather,0.9948809,True
+Que peut-on manger de particulier à Istanbul ?,gastronomy,gastronomy,0.9925052,True
+El température bech tahbet fi Dubai semaine jeya?,weather,weather,0.99513066,True
+Is it possible to book a family holiday in Morocco?,reservation,reservation,0.9869638,True
+Je souhaite annuler mon voyage organisé en Égypte.,cancellation,cancellation,0.9925976,True
+Do you have any hotels available in Tunis?,reservation,reservation,0.98736537,True
+I would like to cancel my organized trip to Greece.,cancellation,cancellation,0.99151915,True
+Je veux connaître les prévisions à Rome pour le 1er janvier.,weather,weather,0.9946195,True
+أبحث عن طبق محلي لذيذ في روما.,gastronomy,gastronomy,0.9943711,True
+How important are family meals in Spain?,gastronomy,gastronomy,0.9945042,True
+بماذا تنصحني أن آكل في اليونان؟,gastronomy,gastronomy,0.99525285,True
+Je voudrais annuler ma réservation d'hôtel à Dubaï s'il vous plaît,cancellation,cancellation,0.99204963,True
+Can you give me today's weather conditions in London?,weather,weather,0.9954236,True
+أريد حجز غرفة في فندق في باريس.,reservation,reservation,0.9845071,True
+كيف سيكون الطقس في دبي يوم 25 ديسمبر؟,weather,weather,0.9955798,True
+How can I cancel my flight to Rome?,cancellation,cancellation,0.9907793,True
+What information is required to book?,reservation,reservation,0.9840008,True
+Je dois annuler mon trajet aérien vers Dubaï s'il vous plaît,cancellation,cancellation,0.99305224,True
+Nheb na3mel voyage m3a 3ayelti l Turkia.,reservation,cancellation,0.56575286,False
+Quelles sont les étapes pour finaliser une réservation ?,reservation,reservation,0.98852646,True
+How can I check whether my booking is confirmed?,reservation,reservation,0.97522384,True
+لم أعد أستطيع السفر وأريد إلغاء حجز الرحلة.,cancellation,cancellation,0.9891102,True
+Kifeh najem n2akked réservation mte3i?,reservation,reservation,0.9319609,True
+Je voudrais consulter les prévisions météo pour Paris.,weather,weather,0.9951532,True
+Chnowa el mekla etta9lidiya fi Maser?,gastronomy,gastronomy,0.93048555,True
+ما الفنادق التي تتوفر فيها غرف في برشلونة؟,reservation,reservation,0.9886656,True
+Je voudrais connaître la température à Istanbul maintenant.,weather,weather,0.9950053,True
+Comment puis-je annuler mon vol vers Rome ?,cancellation,cancellation,0.9916197,True
+I will not be renting a car in Tunis after all.,cancellation,cancellation,0.9895695,True
+Chnowa fama mekla spéciale fi Tokyo?,gastronomy,gastronomy,0.72602916,True
+أبحث عن أطباق خاصة بـ تركيا.,gastronomy,gastronomy,0.9896082,True
+J'aimerais découvrir la cuisine traditionnelle de Italie.,gastronomy,gastronomy,0.9929564,True
+أريد اكتشاف المطبخ التقليدي في مصر.,gastronomy,gastronomy,0.99241966,True
+What will the weather be in Paris on December 25?,weather,weather,0.9949044,True
+Chnowa el mekla etta9lideya fi Greece?,gastronomy,weather,0.9439215,False
+Quels sont les plats traditionnels de Égypte ?,gastronomy,gastronomy,0.99488056,True
+Ma3adech najem nemchi lel circuit.,cancellation,reservation,0.8517738,False
+Quel temps fera-t-il à Le Caire demain ?,weather,weather,0.99541914,True
+Pouvez-vous me donner la météo de Istanbul à une date précise : 7 septembre ?,weather,weather,0.9951368,True
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Barcelona?,weather,weather,0.99533373,True
+Fama vol men Tunis l Roma?,reservation,reservation,0.9779434,True
+What is it like outside in Cairo right now?,weather,weather,0.9955291,True
+Merci d'annuler mon hébergement à Barcelone s'il vous plaît,cancellation,cancellation,0.9922339,True
+What vehicles are available for rent in Istanbul?,reservation,reservation,0.98759127,True
+How do I cancel the room I booked in Paris?,cancellation,cancellation,0.99118704,True
+Je veux annuler ma location de voiture à Paris s'il vous plaît,cancellation,cancellation,0.9913284,True
+لم أعد أرغب في الإقامة في هذا الفندق.,cancellation,cancellation,0.98763895,True
+Kifeh bech ykoun el ta9es fi Cairo nhar 30 juillet?,weather,weather,0.99560344,True
+Nheb n'annuli billet tayara l Cairo.,cancellation,cancellation,0.98962885,True
+Il me faut une réservation d'avion pour Tunis.,reservation,reservation,0.98891336,True
+كيف يكون الطقس اليوم في دبي؟,weather,weather,0.99576026,True
+Comment annuler le séjour que j'ai réservé en Tunisie s'il vous plaît,cancellation,cancellation,0.9932295,True
+Quel temps est prévu à Rome pour le week-end ?,weather,weather,0.99533266,True
+Chnowa les plats elli lezem njarrabhom fi Roma?,gastronomy,gastronomy,0.9950877,True
+Je n'ai plus besoin de la voiture à Rome.,cancellation,cancellation,0.98891956,True
+هل يمكنكم إلغاء باقة السفر؟,cancellation,cancellation,0.9906074,True
+Pouvez-vous me proposer un circuit touristique en Italie ?,reservation,reservation,0.9904207,True
+أريد التراجع عن رحلتي إلى اليابان.,cancellation,cancellation,0.9899205,True
+هل يمكنكم اقتراح برنامج سياحي في تونس؟,reservation,reservation,0.9873284,True
+Finalement menich bch nsefer l Tunis.,cancellation,cancellation,0.87182003,True
+Could you help me plan a guided trip around Spain?,reservation,reservation,0.99032485,True
+What will the weather conditions be in Barcelona on August 10?,weather,weather,0.99544805,True
+Is it possible to reserve a seat on a flight to Istanbul?,reservation,reservation,0.987548,True

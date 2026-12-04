@@ -1,0 +1,5 @@
+﻿language,total_examples,correct_predictions,incorrect_predictions,accuracy_percent
+fr,49,49,0,100.0
+en,38,38,0,100.0
+ar,31,31,0,100.0
+arabizi,36,0,36,0.0

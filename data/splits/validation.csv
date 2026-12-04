@@ -1,151 +1,154 @@
 text,intent,sub_intent,language
-I want to cancel my flight ticket to Cairo.,cancellation,flight,en
-Quelles sont les habitudes culinaires en Grèce ?,gastronomy,food_culture,fr
-Could you cancel my plane ticket to Istanbul?,cancellation,flight,en
-What are the local specialties of Greece?,gastronomy,local_specialties,en
-Que peut-on manger de particulier à Tunis ?,gastronomy,local_specialties,fr
-Je n'ai plus besoin de la voiture à Rome.,cancellation,car_rental,fr
-Fama hébergement disponible fi Tunis?,reservation,hotel,arabizi
-Comment puis-je annuler mon vol vers Le Caire ?,cancellation,flight,fr
-Nlawwej 3la vol l Tunis ghodwa.,reservation,flight,arabizi
-"Ma na3refch cuisine locale, chnowa تنصحني?",gastronomy,food_recommendations,arabizi
-Avez-vous des offres de circuits pour Grèce ?,reservation,organized_trip,fr
-Nlawwej 3la chambre zouz personnes fi London.,reservation,hotel,arabizi
-What vehicles are available for rent in Istanbul?,reservation,car_rental,en
-N7eb na3ref température tawa fi Tunis.,weather,current_weather,arabizi
-Merci d'annuler mon hébergement à Barcelone s'il vous plaît,cancellation,hotel,fr
-Quelle est la météo actuelle à Paris ?,weather,current_weather,fr
-Avez-vous des vols disponibles pour Dubaï cette semaine s'il vous plaît,reservation,flight,fr
-I want to spend a week in Turkey.,reservation,organized_trip,en
-Je cherche une chambre pour deux personnes à Londres.,reservation,hotel,fr
-What is it like outside in Cairo right now?,weather,current_weather,en
-Chnowa les plats elli lezem njarrabhom fi Roma?,gastronomy,food_recommendations,arabizi
-Tnajemou télghiw réservation voiture?,cancellation,car_rental,arabizi
-Nheb norganizi séjour fi Masr.,reservation,organized_trip,arabizi
-Je souhaite annuler mon billet d'avion pour Le Caire.,cancellation,flight,fr
-Do you have any hotels available in Tunis?,reservation,hotel,en
-يجب علي إلغاء حجز السفر بالطائرة.,cancellation,flight,ar
-Kifeh el jaw taw fi Roma?,weather,current_weather,arabizi
-Je voudrais réserver un vol pour Paris.,reservation,flight,fr
-Could you help me purchase a flight ticket to Dubai?,reservation,flight,en
-Chnowa tansa7ni nekel fi Masr?,gastronomy,food_recommendations,arabizi
-هل تساعدونني في حجز سيارة طوال إقامتي في برشلونة؟,reservation,car_rental,ar
-What is the forecast for Rome this weekend?,weather,weather_forecast,en
-Kifeh el jaw lyoum fi Tunis?,weather,current_weather,arabizi
-Je voudrais réserver une chambre à Le Caire.,reservation,hotel,fr
-Tnajem ta3tini météo mta3 lyoum fi Paris?,weather,current_weather,arabizi
-Nheb n'annuli billet tayara l Cairo.,cancellation,flight,arabizi
-Which dishes should I try during my stay in Rome?,gastronomy,food_recommendations,en
-I need a room for two people in London.,reservation,hotel,en
-What dishes are served during celebrations in Japan?,gastronomy,food_culture,en
-Is it windy or rainy in Istanbul right now?,weather,current_weather,en
-Chnowa el météo fi Cairo nhar 25 décembre?,weather,weather_by_date,arabizi
-Quels plats faut-il goûter pour découvrir Grèce ?,gastronomy,traditional_food,fr
-Pouvez-vous m'aider à acheter un billet pour Istanbul s'il vous plaît,reservation,flight,fr
-Chnowa el météo lel weekend fi London?,weather,weather_forecast,arabizi
+Est-il possible de réserver trois nuits dans un hôtel à Istanbul ?,reservation,hotel,fr
+Comment puis-je annuler mon vol vers Le Caire s'il vous plaît,cancellation,flight,fr
+El jaw s5oun tawa fi Istanbul?,weather,current_weather,arabizi
+Quels aliments valent la peine d'être goûtés en Grèce ?,gastronomy,food_recommendations,fr
+Est-il possible de trouver un billet d'avion à destination de Paris ?,reservation,flight,fr
 Nheb nékri karhba fi Cairo.,reservation,car_rental,arabizi
-"Finalement, je ne louerai pas de voiture à Tunis.",cancellation,car_rental,fr
-أريد استئجار سيارة في القاهرة.,reservation,car_rental,ar
-How important are family meals in Greece?,gastronomy,food_culture,en
-أبحث عن أطباق خاصة بـ تركيا.,gastronomy,local_specialties,ar
-هل يمكن معرفة شروط الدفع قبل إجراء الحجز؟,reservation,booking_info,ar
-Quelle météo est prévue à Dubaï le 25 décembre ?,weather,weather_by_date,fr
-Can I book a rental car in Rome?,reservation,car_rental,en
-Nlawwej 3la plat local behi fi Roma.,gastronomy,food_recommendations,arabizi
-Quelles seront les conditions météo à Tunis le 10 août ?,weather,weather_by_date,fr
-Will it rain in Rome on February 14?,weather,weather_by_date,en
-Comment se déroule un repas traditionnel en Maroc ?,gastronomy,food_culture,fr
-Quel temps est prévu à Londres pour le week-end ?,weather,weather_forecast,fr
-ما الطعام أو المنتج الذي تشتهر به تونس؟,gastronomy,local_specialties,ar
-Nlawwej 3la chambre zouz personnes fi Roma.,reservation,hotel,arabizi
-أبحث عن طبق محلي لذيذ في روما.,gastronomy,food_recommendations,ar
-Pouvez-vous annuler mon billet pour Istanbul s'il vous plaît,cancellation,flight,fr
-What will the weather be like in Cairo tomorrow?,weather,weather_forecast,en
-ما هي الأطباق التقليدية في مصر؟,gastronomy,traditional_food,ar
-Chnowa el mekla etta9lidiya fi Tounes?,gastronomy,traditional_food,arabizi
-What will the weather be in Cairo on December 25?,weather,weather_by_date,en
-أحتاج إلى سيارة لمدة خمسة أيام في روما.,reservation,car_rental,ar
-هل ستمطر في روما هذا الأسبوع؟,weather,weather_forecast,ar
-كيف ستكون الأحوال الجوية في تونس يوم 10 أغسطس؟,weather,weather_by_date,ar
-Pouvez-vous m'aider à acheter un billet pour Istanbul ?,reservation,flight,fr
-هل ستكون الأجواء مشمسة في لندن خلال الأيام القادمة؟,weather,weather_forecast,ar
-Je dois annuler les vacances prévues en Espagne.,cancellation,organized_trip,fr
-Je voudrais annuler ma réservation d'hôtel à Le Caire s'il vous plaît,cancellation,hotel,fr
-J'aimerais demander l'annulation de mon vol s'il vous plaît,cancellation,flight,fr
-كيف يكون الطقس اليوم في دبي؟,weather,current_weather,ar
-Which recipes are famous in this region?,gastronomy,local_specialties,en
-أريد إلغاء حجز الفندق في القاهرة.,cancellation,hotel,ar
-بماذا تنصحني أن آكل في اليونان؟,gastronomy,food_recommendations,ar
-Je veux annuler ma location de voiture à Paris s'il vous plaît,cancellation,car_rental,fr
-À quelle heure les habitants prennent-ils généralement leurs repas en Tunisie ?,gastronomy,food_culture,fr
-How do I cancel the room I booked in Paris?,cancellation,hotel,en
-ما حالة الطقس المتوقعة في إسطنبول خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
-Je souhaite annuler mon voyage organisé en Égypte.,cancellation,organized_trip,fr
-أريد حجز غرفة في فندق في باريس.,reservation,hotel,ar
-Pouvez-vous prévoir la météo à Tunis pour demain matin ?,weather,weather_forecast,fr
-ما الأطباق التي تقدم في الأعياد في اليابان؟,gastronomy,food_culture,ar
-هل يمكنكم إلغاء تذكرتي إلى لندن؟,cancellation,flight,ar
-Pouvez-vous citer des recettes typiques de Japon s'il vous plaît,gastronomy,traditional_food,fr
-Quels plats faut-il goûter pour découvrir Grèce s'il vous plaît,gastronomy,traditional_food,fr
-أريد معرفة درجة الحرارة في لندن الآن.,weather,current_weather,ar
-ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في روما؟,gastronomy,food_recommendations,ar
-Nheb nelghi réservation hotel fi Dubai.,cancellation,hotel,arabizi
-أريد حجز تذكرة طيران إلى القاهرة.,reservation,flight,ar
-هل سيكون الجو بارداً في برشلونة بتاريخ 5 نوفمبر؟,weather,weather_by_date,ar
-Quelles sont les étapes pour finaliser une réservation ?,reservation,booking_info,fr
-Comment puis-je annuler mon vol vers Rome ?,cancellation,flight,fr
-I would like to know the temperature in Istanbul now.,weather,current_weather,en
-What are the traditional dishes of Greece?,gastronomy,traditional_food,en
-Nheb nelghi réservation hotel fi Paris.,cancellation,hotel,arabizi
-Can you suggest a hotel with available rooms in Paris?,reservation,hotel,en
-ما التقاليد المرتبطة بالطعام في تركيا؟,gastronomy,food_culture,ar
-هل يمكن أن تعطيني حالة الطقس اليوم في لندن؟,weather,current_weather,ar
-Could you give me the weather forecast for Tunis on October 20?,weather,weather_by_date,en
-Tnajem ta3tini prévisions fi London lel date 18 juin?,weather,weather_by_date,arabizi
-Nheb na3ref el ta9es fi Roma nhar 1 janvier.,weather,weather_by_date,arabizi
-Chnowa el mekla elli test7a9 njarabha fi Espagne?,gastronomy,food_recommendations,arabizi
-What food would you recommend in Greece?,gastronomy,food_recommendations,en
-Je voudrais consulter les prévisions météo pour Paris.,weather,weather_forecast,fr
-أحتاج إلى سيارة لمدة خمسة أيام في لندن.,reservation,car_rental,ar
-How can I cancel my flight to Cairo?,cancellation,flight,en
-Kifeh nalghi réservation vol l Roma?,cancellation,flight,arabizi
-Tnajem tfassarli culture gastronomique mta3 Espagne?,gastronomy,food_culture,arabizi
-Je ne souhaite plus séjourner dans cet hôtel s'il vous plaît,cancellation,hotel,fr
-هل يمكنكم اقتراح فندق متاح في باريس؟,reservation,hotel,ar
-I need to cancel my planned vacation in Greece.,cancellation,organized_trip,en
-J'aimerais réserver un voyage organisé pour Maroc.,reservation,organized_trip,fr
-Chnowa les habitudes alimentaires fi Tounes?,gastronomy,food_culture,arabizi
-ما حالة الطقس المتوقعة في روما خلال عطلة نهاية الأسبوع؟,weather,weather_forecast,ar
-Nheb nchouf prévisions météo mta3 Paris.,weather,weather_forecast,arabizi
-Which food traditions are important in Morocco?,gastronomy,food_culture,en
-Bech tsob el chté fi Cairo semaine hedhi?,weather,weather_forecast,arabizi
-Avez-vous des voitures à louer à Dubaï ?,reservation,car_rental,fr
-Chnowa les produits culinaires elli mayzou Espagne?,gastronomy,local_specialties,arabizi
-Fama ri7 wala chté fi Tunis tawa?,weather,current_weather,arabizi
-Will it be cold in Dubai on February 14?,weather,weather_by_date,en
 "J'aimerais partir à Istanbul demain, quelles places sont disponibles ?",reservation,flight,fr
-Nheb nelghi voyage organisé l Greece.,cancellation,organized_trip,arabizi
-Je souhaite annuler mon billet d'avion pour Le Caire s'il vous plaît,cancellation,flight,fr
-Is it possible to book a family holiday in Morocco?,reservation,organized_trip,en
-Quel temps fera-t-il à Paris le 12 mars ?,weather,weather_by_date,fr
-Tnajem t3aweni ne7jez ticket l Istanbul?,reservation,flight,arabizi
-I would like to cancel my organized trip to Greece.,cancellation,organized_trip,en
-Est-ce qu'il va pleuvoir à Rome cette semaine ?,weather,weather_forecast,fr
-بماذا تنصحني أن آكل في تونس؟,gastronomy,food_recommendations,ar
-Je veux annuler ma location de voiture à Dubaï s'il vous plaît,cancellation,car_rental,fr
-ماذا يمكن أن أتذوق من أكلات مميزة في إسطنبول؟,gastronomy,local_specialties,ar
-Tnajemou t'annuliw réservation chambre?,cancellation,hotel,arabizi
-Je veux annuler ma location de voiture à Dubaï.,cancellation,car_rental,fr
-Qu'est-ce que vous me suggérez de commander à Istanbul ?,gastronomy,food_recommendations,fr
-Quels plats devrais-je essayer pendant mon séjour à Rome ?,gastronomy,food_recommendations,fr
-Tnajem te7jezli voiture fi Paris?,reservation,car_rental,arabizi
-I need to cancel my air travel reservation.,cancellation,flight,en
-Est-il possible de réserver trois nuits dans un hôtel à Londres ?,reservation,hotel,fr
-لن أتمكن من المشاركة في الجولة السياحية.,cancellation,organized_trip,ar
-هل يمكنكم إلغاء باقة السفر؟,cancellation,organized_trip,ar
-Tnajem ta3tini prévision météo sbe7 ghodwa fi Istanbul?,weather,weather_forecast,arabizi
-Comment annuler la chambre que j'ai réservée à Paris s'il vous plaît,cancellation,hotel,fr
-Please cancel my accommodation in Barcelona.,cancellation,hotel,en
-Chnowa el mekla etta9lideya fi Greece?,gastronomy,traditional_food,arabizi
-J'aimerais récupérer une voiture à l'aéroport de Tunis.,reservation,car_rental,fr
+Chnowa najem nékel fi Tounes?,gastronomy,food_recommendations,arabizi
+N7ab n'annuli el billet,cancellation,flight,arabizi
+Merci d'annuler mon hébergement à Dubaï.,cancellation,hotel,fr
+Ma3adech nheb no93od fel hotel hedha.,cancellation,hotel,arabizi
+كيف يمكنني إلغاء رحلتي إلى روما؟,cancellation,flight,ar
+هل يمكنكم اقتراح برنامج سياحي في إيطاليا؟,reservation,organized_trip,ar
+Nheb na3mel réservation 3 nuits fi Istanbul.,reservation,hotel,arabizi
+I am looking for accommodation in Istanbul.,reservation,hotel,en
+Chnowa tansa7ni nékel fi Tounes?,gastronomy,food_recommendations,arabizi
+أريد إلغاء حجز استئجار السيارة في دبي.,cancellation,car_rental,ar
+Il me faut une réservation d'avion pour Tunis s'il vous plaît,reservation,flight,fr
+I need a room for two people in Rome.,reservation,hotel,en
+هل تساعدونني في شراء تذكرة إلى إسطنبول؟,reservation,flight,ar
+What are the eating habits in Egypt?,gastronomy,food_culture,en
+أحتاج إلى مكان للإقامة في إسطنبول.,reservation,hotel,ar
+Je cherche un forfait voyage pour découvrir Maroc.,reservation,organized_trip,fr
+Wa9tech yeklou la3bed fel 3ada fi Tounes?,gastronomy,food_culture,arabizi
+لن أسافر إلى برشلونة في النهاية.,cancellation,flight,ar
+كيف هو الطقس الآن في القاهرة؟,weather,current_weather,ar
+How can I cancel my flight to Paris?,cancellation,flight,en
+هل يمكنكم اقتراح فندق متاح في باريس؟,reservation,hotel,ar
+Avez-vous des voitures à louer à Dubaï ?,reservation,car_rental,fr
+Will temperatures drop in Barcelona next week?,weather,weather_forecast,en
+How is the weather in Tunis today?,weather,current_weather,en
+هل توجد رياح أو أمطار في برشلونة في الوقت الحالي؟,weather,current_weather,ar
+Nheb chambre avec petit déjeuner fi Barcelona.,reservation,hotel,arabizi
+Quelle météo est prévue à Dubaï le 25 décembre ?,weather,weather_by_date,fr
+What are the traditional dishes of Greece?,gastronomy,traditional_food,en
+Do I have to pay a deposit when making a reservation?,reservation,booking_info,en
+Could you cancel my travel package?,cancellation,organized_trip,en
+Qu'est-ce qu'on mange traditionnellement en Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Can you give me today's weather conditions in Paris?,weather,current_weather,en
+ما الأكلات المميزة التي يمكن إيجادها في روما؟,gastronomy,local_specialties,ar
+ما الأطعمة التي تستحق التجربة في إسبانيا؟,gastronomy,food_recommendations,ar
+Kifeh el jaw lyoum fi Barcelona?,weather,current_weather,arabizi
+Quelle météo est prévue à Le Caire le 25 décembre ?,weather,weather_by_date,fr
+Chnowa les produits culinaires elli mayzou Espagne?,gastronomy,local_specialties,arabizi
+Pouvez-vous m'aider à acheter un billet pour Istanbul s'il vous plaît,reservation,flight,fr
+Quels documents faut-il fournir pour effectuer une réservation ?,reservation,booking_info,fr
+هل ستكون الأجواء مشمسة في لندن خلال الأيام القادمة؟,weather,weather_forecast,ar
+Nheb na3mel voyage m3a 3ayelti l Maroc.,reservation,organized_trip,arabizi
+Je souhaite annuler mon billet d'avion pour Le Caire.,cancellation,flight,fr
+ما الطعام أو المنتج الذي تشتهر به تونس؟,gastronomy,local_specialties,ar
+أبحث عن أطباق خاصة بـ المغرب.,gastronomy,local_specialties,ar
+J'aimerais découvrir la cuisine traditionnelle de Tunisie.,gastronomy,traditional_food,fr
+هل الجو حار في روما حالياً؟,weather,current_weather,ar
+هل سيكون الجو بارداً في برشلونة بتاريخ 5 نوفمبر؟,weather,weather_by_date,ar
+Chnowa el météo fi Paris nhar 25 décembre?,weather,weather_by_date,arabizi
+Nlawwej 3la voyage organisé l Maroc.,reservation,organized_trip,arabizi
+Which recipes are famous in this region?,gastronomy,local_specialties,en
+Pouvez-vous me donner la météo de Tunis à une date précise : 20 octobre ?,weather,weather_by_date,fr
+Bech tsob el chte fi Istanbul nhar 14 février?,weather,weather_by_date,arabizi
+Chnowa el plat ely ymathel Italia?,gastronomy,traditional_food,arabizi
+Chnowa el ta9es fi Tunis nhar 10 août?,weather,weather_by_date,arabizi
+Quelles recettes sont célèbres dans cette région ?,gastronomy,local_specialties,fr
+What are the local specialties of Egypt?,gastronomy,local_specialties,en
+Chnowa les habitudes alimentaires fi Greece?,gastronomy,food_culture,arabizi
+Tnajemou tel8iw forfait voyage mte3i?,cancellation,organized_trip,arabizi
+Chnowa ya7dhrou lel 3id fi Turkia?,gastronomy,food_culture,arabizi
+Chnowa el plat ely ymathel el Maroc?,gastronomy,traditional_food,arabizi
+Kifeh bech ykoun el ta9ess fi Paris nhar 12 mars?,weather,weather_by_date,arabizi
+Will temperatures drop in Dubai next week?,weather,weather_forecast,en
+Chnowa el jaw fi Barcelona nhar 10 août?,weather,weather_by_date,arabizi
+Tnajem ta3tini prévision météo sbe7 ghodwa fi Tunis?,weather,weather_forecast,arabizi
+Is it possible to reserve a seat on a flight to London?,reservation,flight,en
+أريد قضاء أسبوع في تركيا.,reservation,organized_trip,ar
+Kifeh nalghi réservation vol l Roma?,cancellation,flight,arabizi
+How can I cancel the holiday I booked in Egypt?,cancellation,organized_trip,en
+Menich msefra,cancellation,flight,arabizi
+أريد معرفة درجة الحرارة في إسطنبول الآن.,weather,current_weather,ar
+J'aimerais découvrir la cuisine traditionnelle de Italie s'il vous plaît,gastronomy,traditional_food,fr
+Pouvez-vous annuler mon billet pour Londres s'il vous plaît,cancellation,flight,fr
+What are the traditional dishes of Egypt?,gastronomy,traditional_food,en
+How can I cancel my flight to Cairo?,cancellation,flight,en
+ما الأطباق التي تقدم في الأعياد في اليابان؟,gastronomy,food_culture,ar
+Pouvez-vous annuler ma réservation de véhicule s'il vous plaît,cancellation,car_rental,fr
+Est-ce qu'il pleuvra à Londres le 14 février ?,weather,weather_by_date,fr
+Could you cancel my plane ticket to Istanbul?,cancellation,flight,en
+Can you suggest an organized tour in Italy?,reservation,organized_trip,en
+هل ستنخفض درجات الحرارة في دبي الأسبوع القادم؟,weather,weather_forecast,ar
+Je cherche les plats propres à Maroc.,gastronomy,local_specialties,fr
+يجب علي إلغاء حجز السفر بالطائرة.,cancellation,flight,ar
+What food would you recommend in Egypt?,gastronomy,food_recommendations,en
+I want to cancel my flight ticket to Cairo.,cancellation,flight,en
+Will it be sunny in London over the next few days?,weather,weather_forecast,en
+Quel plat représente le mieux la gastronomie de Maroc s'il vous plaît,gastronomy,traditional_food,fr
+Comment puis-je annuler mon vol vers Paris ?,cancellation,flight,fr
+What will the weather conditions be in Tunis on August 10?,weather,weather_by_date,en
+Pouvez-vous prévoir la météo à Tunis pour demain matin ?,weather,weather_forecast,fr
+Je voudrais réserver une chambre à Le Caire.,reservation,hotel,fr
+هل يمكنكم إلغاء تذكرتي إلى لندن؟,cancellation,flight,ar
+أريد معرفة درجة الحرارة في لندن الآن.,weather,current_weather,ar
+Which food traditions are important in Morocco?,gastronomy,food_culture,en
+Je veux annuler ma location de voiture à Le Caire s'il vous plaît,cancellation,car_rental,fr
+Pouvez-vous me proposer un circuit touristique en Tunisie ?,reservation,organized_trip,fr
+N7eb na3ref el mekla el 9dima mta3 Japon.,gastronomy,traditional_food,arabizi
+Will it be sunny in Istanbul over the next few days?,weather,weather_forecast,en
+كيف سيكون الطقس في دبي غداً؟,weather,weather_forecast,ar
+Will it rain in Rome on February 14?,weather,weather_by_date,en
+I am looking for accommodation in Tunis.,reservation,hotel,en
+Fama voiture disponible lel location fi Istanbul?,reservation,car_rental,arabizi
+"Je ne connais pas la cuisine locale, que me conseillez-vous ?",gastronomy,food_recommendations,fr
+ما هي الأطباق التقليدية في اليونان؟,gastronomy,traditional_food,ar
+I want to know the weather in Rome on January 1st.,weather,weather_by_date,en
+Je cherche une chambre pour deux personnes à Londres s'il vous plaît,reservation,hotel,fr
+Nheb nelghi location karhba fi Dubai.,cancellation,car_rental,arabizi
+I want to cancel my hotel reservation in Cairo.,cancellation,hotel,en
+ما الأطباق التي تنصحني بتجربتها أثناء إقامتي في روما؟,gastronomy,food_recommendations,ar
+Pouvez-vous annuler mon forfait touristique s'il vous plaît,cancellation,organized_trip,fr
+Tnajem ta9tara7 3liya circuit fi Italia?,reservation,organized_trip,arabizi
+How can I cancel the vehicle I booked?,cancellation,car_rental,en
+Nheb ne7jez chambre fi hotel fi Paris.,reservation,hotel,arabizi
+ما الأطعمة التي تستحق التجربة في اليونان؟,gastronomy,food_recommendations,ar
+I would like to know the temperature in Istanbul now.,weather,current_weather,en
+Will it be cold in Tunis on October 20?,weather,weather_by_date,en
+Can you explain the food culture of Spain?,gastronomy,food_culture,en
+What is the forecast for London this weekend?,weather,weather_forecast,en
+أريد قضاء أسبوع في اليابان.,reservation,organized_trip,ar
 Kifeh tkoun el wajba etta9lidiya fi Italia?,gastronomy,food_culture,arabizi
+Chnowa el jaw ghodwa fi Dubai?,weather,weather_forecast,arabizi
+Nlawwej 3la chambre zouz personnes fi Roma.,reservation,hotel,arabizi
+Je cherche un forfait voyage pour découvrir Turquie.,reservation,organized_trip,fr
+لن أتمكن من المشاركة في الجولة السياحية.,cancellation,organized_trip,ar
+Kifeh nalghi réservation vol l Cairo?,cancellation,flight,arabizi
+هل يمكنك إعطائي توقعات الطقس في إسطنبول ليوم 7 سبتمبر؟,weather,weather_by_date,ar
+How can I confirm my reservation?,reservation,booking_info,en
+Nheb netraja3 3al safra l Japon.,cancellation,organized_trip,arabizi
+Is it windy or rainy in Barcelona right now?,weather,current_weather,en
+Quelles sont les habitudes culinaires en Grèce ?,gastronomy,food_culture,fr
+Pouvez-vous supprimer ma réservation de chambre ?,cancellation,hotel,fr
+Quels plats devrais-je essayer pendant mon séjour à Rome ?,gastronomy,food_recommendations,fr
+"Finalement, j'ai changé d'hôtel et je veux annuler le premier s'il vous plaît",cancellation,hotel,fr
+Je dois annuler mon trajet aérien vers Barcelone s'il vous plaît,cancellation,flight,fr
+بماذا تنصحني أن آكل في تونس؟,gastronomy,food_recommendations,ar
+ما الوصفات المشهورة في هذه المنطقة؟,gastronomy,local_specialties,ar
+Is it possible to reserve a room for three nights in Istanbul?,reservation,hotel,en
+Je souhaite annuler mon voyage organisé en Tunisie s'il vous plaît,cancellation,organized_trip,fr
+I would like to rent a car in Cairo.,reservation,car_rental,en
+Je dois annuler les vacances prévues en Espagne s'il vous plaît,cancellation,organized_trip,fr
+I need to cancel my planned vacation in Spain.,cancellation,organized_trip,en
+Nheb na3ref température tawa fi London.,weather,current_weather,arabizi
+Je dois annuler les vacances prévues en Espagne.,cancellation,organized_trip,fr
+Comment puis-je annuler mon vol vers Paris s'il vous plaît,cancellation,flight,fr
+Chnowa les plats elli lezem njarabhom fi Tunis?,gastronomy,food_recommendations,arabizi
+أحتاج إلى سيارة لمدة خمسة أيام في روما.,reservation,car_rental,ar
+أرغب في إلغاء الرحلة المنظمة إلى مصر.,cancellation,organized_trip,ar
